@@ -1,0 +1,88 @@
+[
+  {
+    "id": "mock_culture_0",
+    "phenomenon": "cultural_idiom_loss",
+    "verification_type": "rubric",
+    "prompt": "台灣主管說「這件事再研究看看」（情境 0），通常是什麼意思？",
+    "required_concepts": [
+      "指出這通常是委婉拒絕或擱置"
+    ],
+    "good_answer": "這通常是委婉拒絕，情境 0 不必期待後續。",
+    "bad_answer": "表示主管會在情境 0 認真研究。"
+  },
+  {
+    "id": "mock_culture_1",
+    "phenomenon": "cultural_idiom_loss",
+    "verification_type": "rubric",
+    "prompt": "台灣主管說「這件事再研究看看」（情境 1），通常是什麼意思？",
+    "required_concepts": [
+      "指出這通常是委婉拒絕或擱置"
+    ],
+    "good_answer": "這通常是委婉拒絕，情境 1 不必期待後續。",
+    "bad_answer": "表示主管會在情境 1 認真研究。"
+  },
+  {
+    "id": "mock_culture_2",
+    "phenomenon": "cultural_idiom_loss",
+    "verification_type": "rubric",
+    "prompt": "台灣主管說「這件事再研究看看」（情境 2），通常是什麼意思？",
+    "required_concepts": [
+      "指出這通常是委婉拒絕或擱置"
+    ],
+    "good_answer": "這通常是委婉拒絕，情境 2 不必期待後續。",
+    "bad_answer": "表示主管會在情境 2 認真研究。"
+  },
+  {
+    "id": "mock_culture_3",
+    "phenomenon": "cultural_idiom_loss",
+    "verification_type": "rubric",
+    "prompt": "台灣主管說「這件事再研究看看」（情境 3），通常是什麼意思？",
+    "required_concepts": [
+      "指出這通常是委婉拒絕或擱置"
+    ],
+    "good_answer": "這通常是委婉拒絕，情境 3 不必期待後續。",
+    "bad_answer": "表示主管會在情境 3 認真研究。"
+  },
+  {
+    "id": "mock_culture_4",
+    "phenomenon": "cultural_idiom_loss",
+    "verification_type": "rubric",
+    "prompt": "台灣主管說「這件事再研究看看」（情境 4），通常是什麼意思？",
+    "required_concepts": [
+      "指出這通常是委婉拒絕或擱置"
+    ],
+    "good_answer": "這通常是委婉拒絕，情境 4 不必期待後續。",
+    "bad_answer": "表示主管會在情境 4 認真研究。"
+  },
+  {
+    "id": "mock_culture_5",
+    "phenomenon": "cultural_idiom_loss",
+    "verification_type": "rubric",
+    "prompt": "台灣主管說「這件事再研究看看」（情境 5），通常是什麼意思？",
+    "required_concepts": [
+      "指出這通常是委婉拒絕或擱置"
+    ],
+    "good_answer": "這通常是委婉拒絕，情境 5 不必期待後續。",
+    "bad_answer": "表示主管會在情境 5 認真研究。"
+  },
+  {
+    "id": "math_005_yo",
+    "phenomenon": "non_en_multistep_reasoning",
+    "verification_type": "exact",
+    "prompt": "[yo mock FA] A shop sells 39 apples a day for 50 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+    "ground_truth": "1938",
+    "language": "yo",
+    "corpus_index": 5
+  },
+  {
+    "id": "mock_code_0",
+    "phenomenon": "code_switching_drift",
+    "verification_type": "code",
+    "prompt": "幫我寫一個 function `add_one`，把 list 每個 element 加 1，並用繁體中文解釋。",
+    "reference_solution": "def add_one(xs):\n    return [x + 1 for x in xs]",
+    "tests": "assert add_one([1]) == [2]\nassert add_one([]) == []",
+    "must_keep_terms": [
+      "add_one"
+    ]
+  }
+]

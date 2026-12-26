@@ -1,0 +1,64 @@
+{
+  "hypotheses": [
+    { "id": "H1a", "text": "孟加拉語數學（中資源），翻譯沒有明顯差別", "cell": "math_bn", "strategy": "always_translate", "direction": "no_difference", "margin": 0.15 },
+    { "id": "H1b", "text": "斯瓦希里語數學（低資源），翻譯優於母語", "cell": "math_sw", "strategy": "always_translate", "direction": "greater" },
+    { "id": "H1c", "text": "印地語數學（高資源），翻譯沒有明顯差別", "cell": "math_hi", "strategy": "always_translate", "direction": "no_difference", "margin": 0.15 },
+    { "id": "H1d", "text": "約魯巴語數學（低資源），翻譯優於母語", "cell": "math_yo", "strategy": "always_translate", "direction": "greater" },
+    { "id": "H1e", "text": "中文程式題（中英夾雜），翻譯沒有明顯差別", "cell": "code_zh", "strategy": "always_translate", "direction": "no_difference", "margin": 0.15 },
+    { "id": "H2a", "text": "台灣文化題，翻譯不如母語", "cell": "culture_zh", "strategy": "always_translate", "direction": "less" },
+    { "id": "H2b", "text": "台灣文化題，詞彙錨定優於母語", "cell": "culture_zh", "strategy": "glossary_anchor", "direction": "greater" }
+  ],
+  "round_1_breadth_scan": {
+    "models": ["qwen", "llama"],
+    "repair_strategies": ["always_translate", "glossary_anchor"],
+    "cells": [
+      { "name": "math_hi", "phenomenon": "non_en_multistep_reasoning", "language": "hi", "r1": 80, "r2": 60 },
+      { "name": "math_sw", "phenomenon": "non_en_multistep_reasoning", "language": "sw", "r1": 80, "r2": 60 },
+      { "name": "math_bn", "phenomenon": "non_en_multistep_reasoning", "language": "bn", "r1": 80, "r2": 60 },
+      { "name": "math_yo", "phenomenon": "non_en_multistep_reasoning", "language": "yo", "r1": 40, "r2": 20 },
+      { "name": "culture_zh", "phenomenon": "cultural_idiom_loss", "language": "zh-TW", "r1": 80, "r2": 60 },
+      { "name": "code_zh", "phenomenon": "code_switching_drift", "language": "zh-TW", "r1": 40, "r2": 60 }
+    ]
+  },
+  "expansion": {
+    "salt": "final",
+    "overgenerate": 1.4,
+    "max_waves": 8,
+    "dedup_jaccard": 0.6,
+    "topics": {
+      "cultural_idiom_loss": [
+        "職場委婉語",
+        "人情與禮俗",
+        "台語借詞",
+        "網路流行語",
+        "飲食文化",
+        "歇後語與成語",
+        "校園用語",
+        "鄰里與家族稱謂",
+        "金錢與生意",
+        "感情與婚姻",
+        "天氣與農事俗諺",
+        "交通與日常生活"
+      ],
+      "code_switching_drift": [
+        "list 處理",
+        "string 清理",
+        "dict 統計",
+        "日期格式",
+        "簡單 parser",
+        "batch 切分",
+        "排序與去重",
+        "ML 資料前處理"
+      ]
+    }
+  },
+  "verification": {
+    "min_judge_accuracy": 0.8
+  },
+  "rebalance_policy": {
+    "prune_threshold_improvement": 0.05,
+    "top_k_branches_for_round_2": 2,
+    "cost_penalty_per_extra_call": 0.01
+  },
+  "benchmark_jobs": 64
+}

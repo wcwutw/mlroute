@@ -1,0 +1,7 @@
+.env
+__pycache__/
+.pytest_cache/
+.venv*
+runs/mock*/
+classifier_private/
+runs/*pilot*/

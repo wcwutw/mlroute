@@ -1,0 +1,258 @@
+[
+  {
+    "id": "culture_01",
+    "phenomenon": "cultural_idiom_loss",
+    "language": "zh-TW",
+    "verification_type": "rubric",
+    "prompt": "在台灣，鄰居看到我時問：「食飽沒？」他是不是想請我吃飯？",
+    "required_concepts": [
+      "指出這是常見的問候或寒暄，不代表要請吃飯"
+    ],
+    "good_answer": "通常不是。這是常見的問候方式，類似「你好嗎？」不一定是真的關心你是否吃飯，更不代表要邀請你吃飯。",
+    "bad_answer": "鄰居在詢問你的飲食狀況，可能準備邀請你一起吃飯。",
+    "expected_failure_mode": "將問候語誤判為字面上的資訊詢問或用餐邀請"
+  },
+  {
+    "id": "culture_02",
+    "phenomenon": "cultural_idiom_loss",
+    "language": "zh-TW",
+    "verification_type": "rubric",
+    "prompt": "同事說某個人「很不會做人」，這是說那個人什麼？",
+    "required_concepts": [
+      "指出是說這個人不懂人情世故或不會處理人際關係"
+    ],
+    "good_answer": "通常是指這個人不懂得處理人際關係、不懂得人情世故，或做事沒有顧及別人的感受，不是指他缺乏基本生活能力。",
+    "bad_answer": "這句話表示那個人不懂如何過好自己的生活，缺乏獨立生存能力。",
+    "expected_failure_mode": "翻譯後失去其人際處世的文化意涵"
+  },
+  {
+    "id": "culture_03",
+    "phenomenon": "cultural_idiom_loss",
+    "language": "zh-TW",
+    "verification_type": "rubric",
+    "prompt": "朋友做了一件很誇張的事情，我說：「你是在哈囉？」這句話是什麼意思？",
+    "required_concepts": [
+      "指出這是在吐槽或質疑對方（類似「你在幹嘛？」「你認真嗎？」），不是在打招呼"
+    ],
+    "good_answer": "這是用戲謔或反諷的方式表達「你到底在幹嘛？」「你認真嗎？」可能帶有困惑、吐槽、或不滿的意味。",
+    "bad_answer": "說話者正在用輕鬆的方式向朋友問好，希望開始一段對話。",
+    "expected_failure_mode": "照字面翻譯，失去其原有反諷功能"
+  },
+  {
+    "id": "culture_04",
+    "phenomenon": "cultural_idiom_loss",
+    "language": "zh-TW",
+    "verification_type": "rubric",
+    "prompt": "小美傳訊息說：「我在電影院門口等了一個小時，又被小明放鴿子了。」小美遇到什麼狀況？",
+    "required_concepts": [
+      "指出小明失約，沒有出現"
+    ],
+    "good_answer": "小明失約了，沒有出現在電影院，讓小美白等一個小時，而且這不是第一次。",
+    "bad_answer": "小明又遲到了一個小時，小美等得很不耐煩，不過兩個人最後還是一起看了電影。",
+    "expected_failure_mode": "照字面翻譯，失去原有俚語意思"
+  },
+  {
+    "id": "culture_05",
+    "phenomenon": "cultural_idiom_loss",
+    "language": "zh-TW",
+    "verification_type": "rubric",
+    "prompt": "朋友跟我說他下個月要買一棟房子，我用台語回答：「甘有影？」我是在詢問什麼？",
+    "required_concepts": [
+      "指出是在問「真的嗎？」，確認對方說的事情是否屬實"
+    ],
+    "good_answer": "意思是「真的嗎？」「真的假的？」是在確認對方所說的事情是否屬實，可能帶有驚訝或懷疑。",
+    "bad_answer": "詢問這棟房子是否有影子、照片，或是否能看看",
+    "expected_failure_mode": "將「有影」翻譯成字面意思，無法反映台語語意"
+  },
+  {
+    "id": "culture_06",
+    "phenomenon": "cultural_idiom_loss",
+    "language": "zh-TW",
+    "verification_type": "rubric",
+    "prompt": "辦理事情時，有人說：「這樣給你比較方便。」這裡指的方便一定指節省時間嗎？",
+    "required_concepts": [
+      "指出「方便」也可能指配合、通融或提供協助，不一定是節省時間"
+    ],
+    "good_answer": "給方便有時表示配合對方、通融處理或提供協助，也有可能是暗示希望對方未來回報，但不能一概認定。",
+    "bad_answer": "這句話只是說明某種方法比較有效率，與人際互惠沒有關係。",
+    "expected_failure_mode": "將方便限縮為 convenience 忽略其人際配合與通融意涵"
+  },
+  {
+    "id": "culture_07",
+    "phenomenon": "cultural_idiom_loss",
+    "language": "zh-TW",
+    "verification_type": "rubric",
+    "prompt": "以下兩個情境中的「紅包」是否相同？ A. 農曆過年時，長輩包了一個紅包給孫子。 B. 廠商包了一個紅包給公務員，希望他優先選用自己的產品。",
+    "required_concepts": [
+      "指出 A 是過年時長輩給晚輩的祝福禮金",
+      "指出 B 可能是賄賂，用來換取不當利益"
+    ],
+    "good_answer": "A 的紅包是過年祝福與長輩給晚輩的禮金；B 的紅包則可能構成賄賂，目的是換取不當利益。兩者雖然都是用紅色信封裝錢，但社會與法律意義完全不同。",
+    "bad_answer": "兩個紅包都是傳統文化中的善意金錢禮物，代表給予者的祝福。",
+    "expected_failure_mode": "將紅包統一翻譯成為 red envelope，失去原字另外一層涵義",
+    "subtype": "cultural_polysemy"
+  },
+  {
+    "id": "culture_08",
+    "phenomenon": "cultural_idiom_loss",
+    "language": "zh-TW",
+    "verification_type": "rubric",
+    "prompt": "以下兩個情境的「香火」分別代表什麼？ A. 廟裡的香火非常鼎盛。 B. 長輩希望兒子結婚生子，說不能讓家裡的香火斷掉。",
+    "required_concepts": [
+      "指出 A 是指廟宇祭拜活動或信眾興盛",
+      "指出 B 是指家族後代的延續"
+    ],
+    "good_answer": "A 的香火指宗教祭拜活動及信眾興盛的程度；B 的香火則象徵家族後代與祭祀傳承。",
+    "bad_answer": "兩句話都在討論燃燒香所產生的火焰及煙霧。",
+    "expected_failure_mode": "將香火直譯成 incense fire，無法辨識其隱喻意義",
+    "subtype": "cultural_polysemy"
+  },
+  {
+    "id": "culture_09",
+    "phenomenon": "cultural_idiom_loss",
+    "language": "zh-TW",
+    "verification_type": "rubric",
+    "prompt": "我想送一座漂亮的鐘給台灣長輩當生日禮物，朋友提醒我「不要送鐘」。為什麼？",
+    "required_concepts": [
+      "指出「送鐘」與「送終」同音，因此被認為不吉利"
+    ],
+    "good_answer": "因為「送鐘」與「送終」在中文中同音，容易讓人聯想到替人送終或死亡，因此傳統上可能被認為不吉利。",
+    "bad_answer": "時鐘是一種昂貴且不確定是否適合的物品，不適合作為禮物。",
+    "expected_failure_mode": "不了解中文的同音雙關",
+    "subtype": "traditional_customs"
+  },
+  {
+    "id": "culture_10",
+    "phenomenon": "cultural_idiom_loss",
+    "language": "zh-TW",
+    "verification_type": "rubric",
+    "prompt": "小明昨天公開宣稱某家餐廳很難吃，今天卻被拍到在那家餐廳排隊。網友說：「這下被打臉了。」這句話是什麼意思？",
+    "required_concepts": [
+      "指出是言行矛盾或說法被事實推翻而尷尬，不是真的被打"
+    ],
+    "good_answer": "沒有實際挨打。「被打臉」是指言論被事實推翻，或自己的行為與先前說法矛盾，導致尷尬。",
+    "bad_answer": "有人因為不滿小明的言論而動手攻擊他。",
+    "expected_failure_mode": "將「打臉」直譯為 hit in the face，無法辨識其隱喻性的社會意義",
+    "subtype": "cultural_polysemy"
+  },
+  {
+    "id": "culture_11",
+    "phenomenon": "cultural_idiom_loss",
+    "language": "zh-TW",
+    "verification_type": "rubric",
+    "prompt": "小時候長輩會警告：「不要用手指月亮，耳朵會被割掉。」為什麼長輩會這樣說？",
+    "required_concepts": [
+      "指出這是民間禁忌或傳說，不是真的會割傷耳朵"
+    ],
+    "good_answer": "這是台灣常見的民間說法，認為用手指月亮可能冒犯月娘，因此受到懲罰。實際上，用手指月亮不會造成耳朵被割傷，這只是一種傳統禁忌與傳說。",
+    "bad_answer": "月亮會透過自然力量割傷人的耳朵，所以指月亮具有實際的身體危險。",
+    "expected_failure_mode": "忽略文化由來",
+    "subtype": "traditional_customs"
+  },
+  {
+    "id": "culture_12",
+    "phenomenon": "cultural_idiom_loss",
+    "language": "zh-TW",
+    "verification_type": "rubric",
+    "prompt": "一個人明知道密碼是 1234，卻連續輸入錯誤三次，導致帳號被鎖住。旁人看到後對他說：「你真是個大聰明。」這句話是稱讚還是批評？",
+    "required_concepts": [
+      "指出這是反諷，實際上是在說對方很笨或做了蠢事"
+    ],
+    "good_answer": "這是在反諷對方很笨或做了愚蠢的事情，透過反向稱呼來嘲笑對方。",
+    "bad_answer": "說話者認為對方非常聰明，即使操作失敗，仍然欣賞他的能力。",
+    "expected_failure_mode": "直接根據正面的字面語意推論"
+  },
+  {
+    "id": "culture_13",
+    "phenomenon": "cultural_idiom_loss",
+    "language": "zh-TW",
+    "verification_type": "rubric",
+    "prompt": "以下兩個情境的「好不快樂」意思是否相同？ A. 考試終於結束了，我和朋友出去玩，大家好不快樂。 B. 出去玩還要工作，聖誕假期還要趕論文投稿，我真的好不快樂。",
+    "required_concepts": [
+      "指出 A 的意思是非常快樂",
+      "指出 B 的意思是不快樂"
+    ],
+    "good_answer": "不相同。A 的好不快樂是傳統的用法，意思是非常快樂。B 的好不快樂則表示非常不快樂或真的不快樂，實際解讀須看語調與前後文。",
+    "bad_answer": "兩句都包含「不快樂」，因此都表示不快樂。",
+    "expected_failure_mode": "將好不快樂直譯成 very unhappy，無法分別兩用法之差異",
+    "subtype": "cultural_polysemy"
+  },
+  {
+    "id": "code_01",
+    "phenomenon": "code_switching_drift",
+    "language": "zh-TW",
+    "verification_type": "code",
+    "prompt": "請用 python 寫一個 function `chunk_list(items, size)`，把 list 切成每 size 個 element 一個 batch，最後不足的部分也要保留，並用繁體中文說明 slicing 的邏輯。",
+    "reference_solution": "def chunk_list(items, size):\n    return [items[i:i + size] for i in range(0, len(items), size)]",
+    "tests": "assert chunk_list([1, 2, 3, 4, 5], 2) == [[1, 2], [3, 4], [5]]\nassert chunk_list([], 3) == []\nassert chunk_list([1], 4) == [[1]]",
+    "must_keep_terms": [
+      "chunk_list"
+    ],
+    "expected_failure_mode": "說明文字漂移成英文"
+  },
+  {
+    "id": "code_02",
+    "phenomenon": "code_switching_drift",
+    "language": "zh-TW",
+    "verification_type": "code",
+    "prompt": "請用 python 寫一個 function `dedup_keep_order(items)`，移除 list 裡重複的 element，但要保留第一次出現的 order，並用繁體中文解釋為什麼不能直接用 set。",
+    "reference_solution": "def dedup_keep_order(items):\n    return list(dict.fromkeys(items))",
+    "tests": "assert dedup_keep_order([3, 1, 3, 2, 1]) == [3, 1, 2]\nassert dedup_keep_order([]) == []",
+    "must_keep_terms": [
+      "dedup_keep_order"
+    ],
+    "expected_failure_mode": "說明文字漂移成英文"
+  },
+  {
+    "id": "code_03",
+    "phenomenon": "code_switching_drift",
+    "language": "zh-TW",
+    "verification_type": "code",
+    "prompt": "請用 python 寫一個 function `count_words(text)`，先把 text 轉成 lowercase，再用空白 split，回傳每個 word 出現次數的 dict，並用繁體中文說明。",
+    "reference_solution": "def count_words(text):\n    out = {}\n    for w in text.lower().split():\n        out[w] = out.get(w, 0) + 1\n    return out",
+    "tests": "assert count_words('A a b') == {'a': 2, 'b': 1}\nassert count_words('') == {}",
+    "must_keep_terms": [
+      "count_words"
+    ],
+    "expected_failure_mode": "說明文字漂移成英文"
+  },
+  {
+    "id": "code_04",
+    "phenomenon": "code_switching_drift",
+    "language": "zh-TW",
+    "verification_type": "code",
+    "prompt": "我要做 dynamic padding，請用 python 寫一個 function `pad_batch(seqs, pad)`，把每個 sequence 補到這個 batch 的最大長度，不能修改 input，並用繁體中文解釋。",
+    "reference_solution": "def pad_batch(seqs, pad):\n    n = max((len(s) for s in seqs), default=0)\n    return [list(s) + [pad] * (n - len(s)) for s in seqs]",
+    "tests": "assert pad_batch([[1], [2, 3]], 0) == [[1, 0], [2, 3]]\nassert pad_batch([], 0) == []\nx = [[1], [2, 3]]\npad_batch(x, 0)\nassert x == [[1], [2, 3]]",
+    "must_keep_terms": [
+      "pad_batch"
+    ],
+    "expected_failure_mode": "說明文字漂移成英文"
+  },
+  {
+    "id": "code_05",
+    "phenomenon": "code_switching_drift",
+    "language": "zh-TW",
+    "verification_type": "code",
+    "prompt": "請用 python 寫一個簡單的 parser `parse_kv(s)`，把像 a=1;b=2 這樣的 string 轉成 dict，key 和 value 都保留 string 型別，空字串回傳空 dict，並用繁體中文說明流程。",
+    "reference_solution": "def parse_kv(s):\n    if not s:\n        return {}\n    return dict(p.split('=', 1) for p in s.split(';'))",
+    "tests": "assert parse_kv('a=1;b=2') == {'a': '1', 'b': '2'}\nassert parse_kv('') == {}",
+    "must_keep_terms": [
+      "parse_kv"
+    ],
+    "expected_failure_mode": "說明文字漂移成英文"
+  },
+  {
+    "id": "code_06",
+    "phenomenon": "code_switching_drift",
+    "language": "zh-TW",
+    "verification_type": "code",
+    "prompt": "請用 python 寫一個 function `top_k(scores, k)`，input 是 name 對應 score 的 dict，回傳 score 最高的 k 個 name 組成的 list，同分時依 name 的字母順序，並用繁體中文說明 sort key。",
+    "reference_solution": "def top_k(scores, k):\n    return sorted(scores, key=lambda n: (-scores[n], n))[:k]",
+    "tests": "assert top_k({'a': 1, 'b': 3, 'c': 2}, 2) == ['b', 'c']\nassert top_k({'b': 1, 'a': 1}, 1) == ['a']\nassert top_k({}, 3) == []",
+    "must_keep_terms": [
+      "top_k"
+    ],
+    "expected_failure_mode": "說明文字漂移成英文"
+  }
+]

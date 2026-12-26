@@ -1,0 +1,12 @@
+[project]
+name = "mlroute-agent"
+version = "0.1.0"
+description = "多語系 LLM 推理失效評測與自動路由修復"
+requires-python = ">=3.10"
+dependencies = ["httpx", "opencc-python-reimplemented", "pydantic>=2"]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+package = false

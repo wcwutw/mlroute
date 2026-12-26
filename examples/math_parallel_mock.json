@@ -1,0 +1,1692 @@
+[
+ {
+  "index": 0,
+  "answer": "944",
+  "text": {
+   "en": "[en mock AA] A shop sells 20 apples a day for 48 days and then throws away 16. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock AA] A shop sells 20 apples a day for 48 days and then throws away 16. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock AA] A shop sells 20 apples a day for 48 days and then throws away 16. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock AA] A shop sells 20 apples a day for 48 days and then throws away 16. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock AA] A shop sells 20 apples a day for 48 days and then throws away 16. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock AA] A shop sells 20 apples a day for 48 days and then throws away 16. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2+n3"
+ },
+ {
+  "index": 1,
+  "answer": "489",
+  "text": {
+   "en": "[en mock BA] A shop sells 28 apples a day for 19 days and then throws away 43. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock BA] A shop sells 28 apples a day for 19 days and then throws away 43. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock BA] A shop sells 28 apples a day for 19 days and then throws away 43. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock BA] A shop sells 28 apples a day for 19 days and then throws away 43. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock BA] A shop sells 28 apples a day for 19 days and then throws away 43. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock BA] A shop sells 28 apples a day for 19 days and then throws away 43. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 2,
+  "answer": "1627",
+  "text": {
+   "en": "[en mock CA] A shop sells 40 apples a day for 42 days and then throws away 53. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock CA] A shop sells 40 apples a day for 42 days and then throws away 53. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock CA] A shop sells 40 apples a day for 42 days and then throws away 53. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock CA] A shop sells 40 apples a day for 42 days and then throws away 53. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock CA] A shop sells 40 apples a day for 42 days and then throws away 53. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock CA] A shop sells 40 apples a day for 42 days and then throws away 53. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 3,
+  "answer": "882",
+  "text": {
+   "en": "[en mock DA] A shop sells 36 apples a day for 25 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock DA] A shop sells 36 apples a day for 25 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock DA] A shop sells 36 apples a day for 25 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock DA] A shop sells 36 apples a day for 25 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock DA] A shop sells 36 apples a day for 25 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock DA] A shop sells 36 apples a day for 25 days and then throws away 18. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 4,
+  "answer": "523",
+  "text": {
+   "en": "[en mock EA] A shop sells 43 apples a day for 13 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock EA] A shop sells 43 apples a day for 13 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock EA] A shop sells 43 apples a day for 13 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock EA] A shop sells 43 apples a day for 13 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock EA] A shop sells 43 apples a day for 13 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock EA] A shop sells 43 apples a day for 13 days and then throws away 36. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 5,
+  "answer": "1938",
+  "text": {
+   "en": "[en mock FA] A shop sells 39 apples a day for 50 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock FA] A shop sells 39 apples a day for 50 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock FA] A shop sells 39 apples a day for 50 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock FA] A shop sells 39 apples a day for 50 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock FA] A shop sells 39 apples a day for 50 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock FA] A shop sells 39 apples a day for 50 days and then throws away 12. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 6,
+  "answer": "2211",
+  "text": {
+   "en": "[en mock GA] A shop sells 56 apples a day for 40 days and then throws away 29. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock GA] A shop sells 56 apples a day for 40 days and then throws away 29. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock GA] A shop sells 56 apples a day for 40 days and then throws away 29. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock GA] A shop sells 56 apples a day for 40 days and then throws away 29. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock GA] A shop sells 56 apples a day for 40 days and then throws away 29. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock GA] A shop sells 56 apples a day for 40 days and then throws away 29. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 7,
+  "answer": "1459",
+  "text": {
+   "en": "[en mock HA] A shop sells 58 apples a day for 26 days and then throws away 49. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock HA] A shop sells 58 apples a day for 26 days and then throws away 49. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock HA] A shop sells 58 apples a day for 26 days and then throws away 49. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock HA] A shop sells 58 apples a day for 26 days and then throws away 49. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock HA] A shop sells 58 apples a day for 26 days and then throws away 49. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock HA] A shop sells 58 apples a day for 26 days and then throws away 49. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 8,
+  "answer": "563",
+  "text": {
+   "en": "[en mock JA] A shop sells 18 apples a day for 32 days and then throws away 13. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock JA] A shop sells 18 apples a day for 32 days and then throws away 13. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock JA] A shop sells 18 apples a day for 32 days and then throws away 13. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock JA] A shop sells 18 apples a day for 32 days and then throws away 13. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock JA] A shop sells 18 apples a day for 32 days and then throws away 13. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock JA] A shop sells 18 apples a day for 32 days and then throws away 13. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 9,
+  "answer": "643",
+  "text": {
+   "en": "[en mock KA] A shop sells 13 apples a day for 53 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock KA] A shop sells 13 apples a day for 53 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock KA] A shop sells 13 apples a day for 53 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock KA] A shop sells 13 apples a day for 53 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock KA] A shop sells 13 apples a day for 53 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock KA] A shop sells 13 apples a day for 53 days and then throws away 46. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 10,
+  "answer": "377",
+  "text": {
+   "en": "[en mock LA] A shop sells 12 apples a day for 36 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock LA] A shop sells 12 apples a day for 36 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock LA] A shop sells 12 apples a day for 36 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock LA] A shop sells 12 apples a day for 36 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock LA] A shop sells 12 apples a day for 36 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock LA] A shop sells 12 apples a day for 36 days and then throws away 55. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 11,
+  "answer": "917",
+  "text": {
+   "en": "[en mock MA] A shop sells 25 apples a day for 39 days and then throws away 58. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock MA] A shop sells 25 apples a day for 39 days and then throws away 58. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock MA] A shop sells 25 apples a day for 39 days and then throws away 58. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock MA] A shop sells 25 apples a day for 39 days and then throws away 58. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock MA] A shop sells 25 apples a day for 39 days and then throws away 58. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock MA] A shop sells 25 apples a day for 39 days and then throws away 58. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 12,
+  "answer": "559",
+  "text": {
+   "en": "[en mock NA] A shop sells 13 apples a day for 45 days and then throws away 26. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock NA] A shop sells 13 apples a day for 45 days and then throws away 26. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock NA] A shop sells 13 apples a day for 45 days and then throws away 26. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock NA] A shop sells 13 apples a day for 45 days and then throws away 26. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock NA] A shop sells 13 apples a day for 45 days and then throws away 26. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock NA] A shop sells 13 apples a day for 45 days and then throws away 26. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2+n3"
+ },
+ {
+  "index": 13,
+  "answer": "1673",
+  "text": {
+   "en": "[en mock PA] A shop sells 40 apples a day for 43 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock PA] A shop sells 40 apples a day for 43 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock PA] A shop sells 40 apples a day for 43 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock PA] A shop sells 40 apples a day for 43 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock PA] A shop sells 40 apples a day for 43 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock PA] A shop sells 40 apples a day for 43 days and then throws away 47. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 14,
+  "answer": "829",
+  "text": {
+   "en": "[en mock QA] A shop sells 26 apples a day for 34 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock QA] A shop sells 26 apples a day for 34 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock QA] A shop sells 26 apples a day for 34 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock QA] A shop sells 26 apples a day for 34 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock QA] A shop sells 26 apples a day for 34 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock QA] A shop sells 26 apples a day for 34 days and then throws away 55. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 15,
+  "answer": "1036",
+  "text": {
+   "en": "[en mock RA] A shop sells 26 apples a day for 41 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock RA] A shop sells 26 apples a day for 41 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock RA] A shop sells 26 apples a day for 41 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock RA] A shop sells 26 apples a day for 41 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock RA] A shop sells 26 apples a day for 41 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock RA] A shop sells 26 apples a day for 41 days and then throws away 30. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 16,
+  "answer": "447",
+  "text": {
+   "en": "[en mock SA] A shop sells 13 apples a day for 38 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock SA] A shop sells 13 apples a day for 38 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock SA] A shop sells 13 apples a day for 38 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock SA] A shop sells 13 apples a day for 38 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock SA] A shop sells 13 apples a day for 38 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock SA] A shop sells 13 apples a day for 38 days and then throws away 47. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 17,
+  "answer": "931",
+  "text": {
+   "en": "[en mock TA] A shop sells 53 apples a day for 18 days and then throws away 23. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock TA] A shop sells 53 apples a day for 18 days and then throws away 23. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock TA] A shop sells 53 apples a day for 18 days and then throws away 23. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock TA] A shop sells 53 apples a day for 18 days and then throws away 23. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock TA] A shop sells 53 apples a day for 18 days and then throws away 23. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock TA] A shop sells 53 apples a day for 18 days and then throws away 23. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 18,
+  "answer": "2986",
+  "text": {
+   "en": "[en mock UA] A shop sells 52 apples a day for 58 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock UA] A shop sells 52 apples a day for 58 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock UA] A shop sells 52 apples a day for 58 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock UA] A shop sells 52 apples a day for 58 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock UA] A shop sells 52 apples a day for 58 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock UA] A shop sells 52 apples a day for 58 days and then throws away 30. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 19,
+  "answer": "1088",
+  "text": {
+   "en": "[en mock VA] A shop sells 19 apples a day for 59 days and then throws away 33. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock VA] A shop sells 19 apples a day for 59 days and then throws away 33. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock VA] A shop sells 19 apples a day for 59 days and then throws away 33. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock VA] A shop sells 19 apples a day for 59 days and then throws away 33. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock VA] A shop sells 19 apples a day for 59 days and then throws away 33. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock VA] A shop sells 19 apples a day for 59 days and then throws away 33. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 20,
+  "answer": "3262",
+  "text": {
+   "en": "[en mock WA] A shop sells 58 apples a day for 57 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock WA] A shop sells 58 apples a day for 57 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock WA] A shop sells 58 apples a day for 57 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock WA] A shop sells 58 apples a day for 57 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock WA] A shop sells 58 apples a day for 57 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock WA] A shop sells 58 apples a day for 57 days and then throws away 44. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 21,
+  "answer": "1662",
+  "text": {
+   "en": "[en mock XA] A shop sells 39 apples a day for 44 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock XA] A shop sells 39 apples a day for 44 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock XA] A shop sells 39 apples a day for 44 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock XA] A shop sells 39 apples a day for 44 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock XA] A shop sells 39 apples a day for 44 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock XA] A shop sells 39 apples a day for 44 days and then throws away 54. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 22,
+  "answer": "714",
+  "text": {
+   "en": "[en mock YA] A shop sells 24 apples a day for 31 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock YA] A shop sells 24 apples a day for 31 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock YA] A shop sells 24 apples a day for 31 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock YA] A shop sells 24 apples a day for 31 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock YA] A shop sells 24 apples a day for 31 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock YA] A shop sells 24 apples a day for 31 days and then throws away 30. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 23,
+  "answer": "2063",
+  "text": {
+   "en": "[en mock ZA] A shop sells 49 apples a day for 43 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock ZA] A shop sells 49 apples a day for 43 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock ZA] A shop sells 49 apples a day for 43 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock ZA] A shop sells 49 apples a day for 43 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock ZA] A shop sells 49 apples a day for 43 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock ZA] A shop sells 49 apples a day for 43 days and then throws away 44. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 24,
+  "answer": "1799",
+  "text": {
+   "en": "[en mock AB] A shop sells 37 apples a day for 49 days and then throws away 14. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock AB] A shop sells 37 apples a day for 49 days and then throws away 14. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock AB] A shop sells 37 apples a day for 49 days and then throws away 14. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock AB] A shop sells 37 apples a day for 49 days and then throws away 14. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock AB] A shop sells 37 apples a day for 49 days and then throws away 14. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock AB] A shop sells 37 apples a day for 49 days and then throws away 14. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2+n3"
+ },
+ {
+  "index": 25,
+  "answer": "1075",
+  "text": {
+   "en": "[en mock BB] A shop sells 42 apples a day for 27 days and then throws away 59. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock BB] A shop sells 42 apples a day for 27 days and then throws away 59. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock BB] A shop sells 42 apples a day for 27 days and then throws away 59. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock BB] A shop sells 42 apples a day for 27 days and then throws away 59. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock BB] A shop sells 42 apples a day for 27 days and then throws away 59. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock BB] A shop sells 42 apples a day for 27 days and then throws away 59. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 26,
+  "answer": "1352",
+  "text": {
+   "en": "[en mock CB] A shop sells 37 apples a day for 38 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock CB] A shop sells 37 apples a day for 38 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock CB] A shop sells 37 apples a day for 38 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock CB] A shop sells 37 apples a day for 38 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock CB] A shop sells 37 apples a day for 38 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock CB] A shop sells 37 apples a day for 38 days and then throws away 54. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 27,
+  "answer": "758",
+  "text": {
+   "en": "[en mock DB] A shop sells 23 apples a day for 35 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock DB] A shop sells 23 apples a day for 35 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock DB] A shop sells 23 apples a day for 35 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock DB] A shop sells 23 apples a day for 35 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock DB] A shop sells 23 apples a day for 35 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock DB] A shop sells 23 apples a day for 35 days and then throws away 47. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 28,
+  "answer": "3021",
+  "text": {
+   "en": "[en mock EB] A shop sells 56 apples a day for 55 days and then throws away 59. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock EB] A shop sells 56 apples a day for 55 days and then throws away 59. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock EB] A shop sells 56 apples a day for 55 days and then throws away 59. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock EB] A shop sells 56 apples a day for 55 days and then throws away 59. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock EB] A shop sells 56 apples a day for 55 days and then throws away 59. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock EB] A shop sells 56 apples a day for 55 days and then throws away 59. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 29,
+  "answer": "555",
+  "text": {
+   "en": "[en mock FB] A shop sells 35 apples a day for 17 days and then throws away 40. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock FB] A shop sells 35 apples a day for 17 days and then throws away 40. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock FB] A shop sells 35 apples a day for 17 days and then throws away 40. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock FB] A shop sells 35 apples a day for 17 days and then throws away 40. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock FB] A shop sells 35 apples a day for 17 days and then throws away 40. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock FB] A shop sells 35 apples a day for 17 days and then throws away 40. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 30,
+  "answer": "2358",
+  "text": {
+   "en": "[en mock GB] A shop sells 54 apples a day for 44 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock GB] A shop sells 54 apples a day for 44 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock GB] A shop sells 54 apples a day for 44 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock GB] A shop sells 54 apples a day for 44 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock GB] A shop sells 54 apples a day for 44 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock GB] A shop sells 54 apples a day for 44 days and then throws away 18. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 31,
+  "answer": "953",
+  "text": {
+   "en": "[en mock HB] A shop sells 22 apples a day for 45 days and then throws away 37. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock HB] A shop sells 22 apples a day for 45 days and then throws away 37. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock HB] A shop sells 22 apples a day for 45 days and then throws away 37. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock HB] A shop sells 22 apples a day for 45 days and then throws away 37. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock HB] A shop sells 22 apples a day for 45 days and then throws away 37. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock HB] A shop sells 22 apples a day for 45 days and then throws away 37. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 32,
+  "answer": "1447",
+  "text": {
+   "en": "[en mock JB] A shop sells 35 apples a day for 43 days and then throws away 58. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock JB] A shop sells 35 apples a day for 43 days and then throws away 58. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock JB] A shop sells 35 apples a day for 43 days and then throws away 58. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock JB] A shop sells 35 apples a day for 43 days and then throws away 58. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock JB] A shop sells 35 apples a day for 43 days and then throws away 58. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock JB] A shop sells 35 apples a day for 43 days and then throws away 58. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 33,
+  "answer": "532",
+  "text": {
+   "en": "[en mock KB] A shop sells 13 apples a day for 42 days and then throws away 14. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock KB] A shop sells 13 apples a day for 42 days and then throws away 14. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock KB] A shop sells 13 apples a day for 42 days and then throws away 14. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock KB] A shop sells 13 apples a day for 42 days and then throws away 14. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock KB] A shop sells 13 apples a day for 42 days and then throws away 14. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock KB] A shop sells 13 apples a day for 42 days and then throws away 14. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 34,
+  "answer": "1716",
+  "text": {
+   "en": "[en mock LB] A shop sells 31 apples a day for 57 days and then throws away 51. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock LB] A shop sells 31 apples a day for 57 days and then throws away 51. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock LB] A shop sells 31 apples a day for 57 days and then throws away 51. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock LB] A shop sells 31 apples a day for 57 days and then throws away 51. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock LB] A shop sells 31 apples a day for 57 days and then throws away 51. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock LB] A shop sells 31 apples a day for 57 days and then throws away 51. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 35,
+  "answer": "1760",
+  "text": {
+   "en": "[en mock MB] A shop sells 49 apples a day for 37 days and then throws away 53. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock MB] A shop sells 49 apples a day for 37 days and then throws away 53. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock MB] A shop sells 49 apples a day for 37 days and then throws away 53. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock MB] A shop sells 49 apples a day for 37 days and then throws away 53. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock MB] A shop sells 49 apples a day for 37 days and then throws away 53. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock MB] A shop sells 49 apples a day for 37 days and then throws away 53. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 36,
+  "answer": "942",
+  "text": {
+   "en": "[en mock NB] A shop sells 22 apples a day for 44 days and then throws away 26. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock NB] A shop sells 22 apples a day for 44 days and then throws away 26. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock NB] A shop sells 22 apples a day for 44 days and then throws away 26. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock NB] A shop sells 22 apples a day for 44 days and then throws away 26. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock NB] A shop sells 22 apples a day for 44 days and then throws away 26. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock NB] A shop sells 22 apples a day for 44 days and then throws away 26. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2+n3"
+ },
+ {
+  "index": 37,
+  "answer": "242",
+  "text": {
+   "en": "[en mock PB] A shop sells 12 apples a day for 24 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock PB] A shop sells 12 apples a day for 24 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock PB] A shop sells 12 apples a day for 24 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock PB] A shop sells 12 apples a day for 24 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock PB] A shop sells 12 apples a day for 24 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock PB] A shop sells 12 apples a day for 24 days and then throws away 46. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 38,
+  "answer": "1185",
+  "text": {
+   "en": "[en mock QB] A shop sells 47 apples a day for 26 days and then throws away 37. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock QB] A shop sells 47 apples a day for 26 days and then throws away 37. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock QB] A shop sells 47 apples a day for 26 days and then throws away 37. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock QB] A shop sells 47 apples a day for 26 days and then throws away 37. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock QB] A shop sells 47 apples a day for 26 days and then throws away 37. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock QB] A shop sells 47 apples a day for 26 days and then throws away 37. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 39,
+  "answer": "1448",
+  "text": {
+   "en": "[en mock RB] A shop sells 44 apples a day for 34 days and then throws away 48. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock RB] A shop sells 44 apples a day for 34 days and then throws away 48. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock RB] A shop sells 44 apples a day for 34 days and then throws away 48. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock RB] A shop sells 44 apples a day for 34 days and then throws away 48. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock RB] A shop sells 44 apples a day for 34 days and then throws away 48. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock RB] A shop sells 44 apples a day for 34 days and then throws away 48. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 40,
+  "answer": "1365",
+  "text": {
+   "en": "[en mock SB] A shop sells 34 apples a day for 41 days and then throws away 29. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock SB] A shop sells 34 apples a day for 41 days and then throws away 29. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock SB] A shop sells 34 apples a day for 41 days and then throws away 29. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock SB] A shop sells 34 apples a day for 41 days and then throws away 29. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock SB] A shop sells 34 apples a day for 41 days and then throws away 29. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock SB] A shop sells 34 apples a day for 41 days and then throws away 29. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 41,
+  "answer": "2488",
+  "text": {
+   "en": "[en mock TB] A shop sells 54 apples a day for 47 days and then throws away 50. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock TB] A shop sells 54 apples a day for 47 days and then throws away 50. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock TB] A shop sells 54 apples a day for 47 days and then throws away 50. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock TB] A shop sells 54 apples a day for 47 days and then throws away 50. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock TB] A shop sells 54 apples a day for 47 days and then throws away 50. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock TB] A shop sells 54 apples a day for 47 days and then throws away 50. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 42,
+  "answer": "660",
+  "text": {
+   "en": "[en mock UB] A shop sells 58 apples a day for 12 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock UB] A shop sells 58 apples a day for 12 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock UB] A shop sells 58 apples a day for 12 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock UB] A shop sells 58 apples a day for 12 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock UB] A shop sells 58 apples a day for 12 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock UB] A shop sells 58 apples a day for 12 days and then throws away 36. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 43,
+  "answer": "2576",
+  "text": {
+   "en": "[en mock VB] A shop sells 59 apples a day for 44 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock VB] A shop sells 59 apples a day for 44 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock VB] A shop sells 59 apples a day for 44 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock VB] A shop sells 59 apples a day for 44 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock VB] A shop sells 59 apples a day for 44 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock VB] A shop sells 59 apples a day for 44 days and then throws away 20. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 44,
+  "answer": "2090",
+  "text": {
+   "en": "[en mock WB] A shop sells 45 apples a day for 47 days and then throws away 25. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock WB] A shop sells 45 apples a day for 47 days and then throws away 25. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock WB] A shop sells 45 apples a day for 47 days and then throws away 25. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock WB] A shop sells 45 apples a day for 47 days and then throws away 25. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock WB] A shop sells 45 apples a day for 47 days and then throws away 25. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock WB] A shop sells 45 apples a day for 47 days and then throws away 25. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 45,
+  "answer": "543",
+  "text": {
+   "en": "[en mock XB] A shop sells 39 apples a day for 15 days and then throws away 42. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock XB] A shop sells 39 apples a day for 15 days and then throws away 42. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock XB] A shop sells 39 apples a day for 15 days and then throws away 42. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock XB] A shop sells 39 apples a day for 15 days and then throws away 42. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock XB] A shop sells 39 apples a day for 15 days and then throws away 42. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock XB] A shop sells 39 apples a day for 15 days and then throws away 42. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 46,
+  "answer": "1633",
+  "text": {
+   "en": "[en mock YB] A shop sells 35 apples a day for 48 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock YB] A shop sells 35 apples a day for 48 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock YB] A shop sells 35 apples a day for 48 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock YB] A shop sells 35 apples a day for 48 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock YB] A shop sells 35 apples a day for 48 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock YB] A shop sells 35 apples a day for 48 days and then throws away 47. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 47,
+  "answer": "1018",
+  "text": {
+   "en": "[en mock ZB] A shop sells 24 apples a day for 44 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock ZB] A shop sells 24 apples a day for 44 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock ZB] A shop sells 24 apples a day for 44 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock ZB] A shop sells 24 apples a day for 44 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock ZB] A shop sells 24 apples a day for 44 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock ZB] A shop sells 24 apples a day for 44 days and then throws away 38. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 48,
+  "answer": "1424",
+  "text": {
+   "en": "[en mock AC] A shop sells 43 apples a day for 34 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock AC] A shop sells 43 apples a day for 34 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock AC] A shop sells 43 apples a day for 34 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock AC] A shop sells 43 apples a day for 34 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock AC] A shop sells 43 apples a day for 34 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock AC] A shop sells 43 apples a day for 34 days and then throws away 38. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2+n3"
+ },
+ {
+  "index": 49,
+  "answer": "362",
+  "text": {
+   "en": "[en mock BC] A shop sells 34 apples a day for 12 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock BC] A shop sells 34 apples a day for 12 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock BC] A shop sells 34 apples a day for 12 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock BC] A shop sells 34 apples a day for 12 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock BC] A shop sells 34 apples a day for 12 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock BC] A shop sells 34 apples a day for 12 days and then throws away 46. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 50,
+  "answer": "2313",
+  "text": {
+   "en": "[en mock CC] A shop sells 46 apples a day for 51 days and then throws away 33. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock CC] A shop sells 46 apples a day for 51 days and then throws away 33. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock CC] A shop sells 46 apples a day for 51 days and then throws away 33. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock CC] A shop sells 46 apples a day for 51 days and then throws away 33. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock CC] A shop sells 46 apples a day for 51 days and then throws away 33. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock CC] A shop sells 46 apples a day for 51 days and then throws away 33. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 51,
+  "answer": "2037",
+  "text": {
+   "en": "[en mock DC] A shop sells 41 apples a day for 50 days and then throws away 13. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock DC] A shop sells 41 apples a day for 50 days and then throws away 13. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock DC] A shop sells 41 apples a day for 50 days and then throws away 13. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock DC] A shop sells 41 apples a day for 50 days and then throws away 13. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock DC] A shop sells 41 apples a day for 50 days and then throws away 13. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock DC] A shop sells 41 apples a day for 50 days and then throws away 13. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 52,
+  "answer": "1329",
+  "text": {
+   "en": "[en mock EC] A shop sells 26 apples a day for 52 days and then throws away 23. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock EC] A shop sells 26 apples a day for 52 days and then throws away 23. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock EC] A shop sells 26 apples a day for 52 days and then throws away 23. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock EC] A shop sells 26 apples a day for 52 days and then throws away 23. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock EC] A shop sells 26 apples a day for 52 days and then throws away 23. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock EC] A shop sells 26 apples a day for 52 days and then throws away 23. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 53,
+  "answer": "2280",
+  "text": {
+   "en": "[en mock FC] A shop sells 47 apples a day for 49 days and then throws away 23. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock FC] A shop sells 47 apples a day for 49 days and then throws away 23. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock FC] A shop sells 47 apples a day for 49 days and then throws away 23. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock FC] A shop sells 47 apples a day for 49 days and then throws away 23. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock FC] A shop sells 47 apples a day for 49 days and then throws away 23. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock FC] A shop sells 47 apples a day for 49 days and then throws away 23. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 54,
+  "answer": "771",
+  "text": {
+   "en": "[en mock GC] A shop sells 17 apples a day for 47 days and then throws away 28. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock GC] A shop sells 17 apples a day for 47 days and then throws away 28. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock GC] A shop sells 17 apples a day for 47 days and then throws away 28. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock GC] A shop sells 17 apples a day for 47 days and then throws away 28. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock GC] A shop sells 17 apples a day for 47 days and then throws away 28. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock GC] A shop sells 17 apples a day for 47 days and then throws away 28. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 55,
+  "answer": "754",
+  "text": {
+   "en": "[en mock HC] A shop sells 14 apples a day for 55 days and then throws away 16. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock HC] A shop sells 14 apples a day for 55 days and then throws away 16. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock HC] A shop sells 14 apples a day for 55 days and then throws away 16. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock HC] A shop sells 14 apples a day for 55 days and then throws away 16. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock HC] A shop sells 14 apples a day for 55 days and then throws away 16. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock HC] A shop sells 14 apples a day for 55 days and then throws away 16. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 56,
+  "answer": "181",
+  "text": {
+   "en": "[en mock JC] A shop sells 17 apples a day for 13 days and then throws away 40. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock JC] A shop sells 17 apples a day for 13 days and then throws away 40. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock JC] A shop sells 17 apples a day for 13 days and then throws away 40. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock JC] A shop sells 17 apples a day for 13 days and then throws away 40. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock JC] A shop sells 17 apples a day for 13 days and then throws away 40. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock JC] A shop sells 17 apples a day for 13 days and then throws away 40. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 57,
+  "answer": "321",
+  "text": {
+   "en": "[en mock KC] A shop sells 12 apples a day for 29 days and then throws away 27. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock KC] A shop sells 12 apples a day for 29 days and then throws away 27. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock KC] A shop sells 12 apples a day for 29 days and then throws away 27. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock KC] A shop sells 12 apples a day for 29 days and then throws away 27. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock KC] A shop sells 12 apples a day for 29 days and then throws away 27. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock KC] A shop sells 12 apples a day for 29 days and then throws away 27. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 58,
+  "answer": "500",
+  "text": {
+   "en": "[en mock LC] A shop sells 29 apples a day for 19 days and then throws away 51. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock LC] A shop sells 29 apples a day for 19 days and then throws away 51. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock LC] A shop sells 29 apples a day for 19 days and then throws away 51. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock LC] A shop sells 29 apples a day for 19 days and then throws away 51. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock LC] A shop sells 29 apples a day for 19 days and then throws away 51. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock LC] A shop sells 29 apples a day for 19 days and then throws away 51. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 59,
+  "answer": "752",
+  "text": {
+   "en": "[en mock MC] A shop sells 23 apples a day for 34 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock MC] A shop sells 23 apples a day for 34 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock MC] A shop sells 23 apples a day for 34 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock MC] A shop sells 23 apples a day for 34 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock MC] A shop sells 23 apples a day for 34 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock MC] A shop sells 23 apples a day for 34 days and then throws away 30. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 60,
+  "answer": "324",
+  "text": {
+   "en": "[en mock NC] A shop sells 16 apples a day for 22 days and then throws away 28. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock NC] A shop sells 16 apples a day for 22 days and then throws away 28. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock NC] A shop sells 16 apples a day for 22 days and then throws away 28. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock NC] A shop sells 16 apples a day for 22 days and then throws away 28. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock NC] A shop sells 16 apples a day for 22 days and then throws away 28. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock NC] A shop sells 16 apples a day for 22 days and then throws away 28. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2+n3"
+ },
+ {
+  "index": 61,
+  "answer": "936",
+  "text": {
+   "en": "[en mock PC] A shop sells 45 apples a day for 22 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock PC] A shop sells 45 apples a day for 22 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock PC] A shop sells 45 apples a day for 22 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock PC] A shop sells 45 apples a day for 22 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock PC] A shop sells 45 apples a day for 22 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock PC] A shop sells 45 apples a day for 22 days and then throws away 54. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 62,
+  "answer": "1480",
+  "text": {
+   "en": "[en mock QC] A shop sells 29 apples a day for 53 days and then throws away 57. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock QC] A shop sells 29 apples a day for 53 days and then throws away 57. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock QC] A shop sells 29 apples a day for 53 days and then throws away 57. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock QC] A shop sells 29 apples a day for 53 days and then throws away 57. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock QC] A shop sells 29 apples a day for 53 days and then throws away 57. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock QC] A shop sells 29 apples a day for 53 days and then throws away 57. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 63,
+  "answer": "1174",
+  "text": {
+   "en": "[en mock RC] A shop sells 30 apples a day for 41 days and then throws away 56. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock RC] A shop sells 30 apples a day for 41 days and then throws away 56. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock RC] A shop sells 30 apples a day for 41 days and then throws away 56. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock RC] A shop sells 30 apples a day for 41 days and then throws away 56. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock RC] A shop sells 30 apples a day for 41 days and then throws away 56. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock RC] A shop sells 30 apples a day for 41 days and then throws away 56. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 64,
+  "answer": "1334",
+  "text": {
+   "en": "[en mock SC] A shop sells 32 apples a day for 43 days and then throws away 42. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock SC] A shop sells 32 apples a day for 43 days and then throws away 42. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock SC] A shop sells 32 apples a day for 43 days and then throws away 42. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock SC] A shop sells 32 apples a day for 43 days and then throws away 42. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock SC] A shop sells 32 apples a day for 43 days and then throws away 42. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock SC] A shop sells 32 apples a day for 43 days and then throws away 42. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 65,
+  "answer": "216",
+  "text": {
+   "en": "[en mock TC] A shop sells 19 apples a day for 13 days and then throws away 31. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock TC] A shop sells 19 apples a day for 13 days and then throws away 31. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock TC] A shop sells 19 apples a day for 13 days and then throws away 31. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock TC] A shop sells 19 apples a day for 13 days and then throws away 31. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock TC] A shop sells 19 apples a day for 13 days and then throws away 31. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock TC] A shop sells 19 apples a day for 13 days and then throws away 31. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 66,
+  "answer": "1150",
+  "text": {
+   "en": "[en mock UC] A shop sells 36 apples a day for 33 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock UC] A shop sells 36 apples a day for 33 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock UC] A shop sells 36 apples a day for 33 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock UC] A shop sells 36 apples a day for 33 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock UC] A shop sells 36 apples a day for 33 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock UC] A shop sells 36 apples a day for 33 days and then throws away 38. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 67,
+  "answer": "654",
+  "text": {
+   "en": "[en mock VC] A shop sells 24 apples a day for 28 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock VC] A shop sells 24 apples a day for 28 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock VC] A shop sells 24 apples a day for 28 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock VC] A shop sells 24 apples a day for 28 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock VC] A shop sells 24 apples a day for 28 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock VC] A shop sells 24 apples a day for 28 days and then throws away 18. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 68,
+  "answer": "1580",
+  "text": {
+   "en": "[en mock WC] A shop sells 28 apples a day for 58 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock WC] A shop sells 28 apples a day for 58 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock WC] A shop sells 28 apples a day for 58 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock WC] A shop sells 28 apples a day for 58 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock WC] A shop sells 28 apples a day for 58 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock WC] A shop sells 28 apples a day for 58 days and then throws away 44. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 69,
+  "answer": "1211",
+  "text": {
+   "en": "[en mock XC] A shop sells 25 apples a day for 50 days and then throws away 39. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock XC] A shop sells 25 apples a day for 50 days and then throws away 39. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock XC] A shop sells 25 apples a day for 50 days and then throws away 39. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock XC] A shop sells 25 apples a day for 50 days and then throws away 39. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock XC] A shop sells 25 apples a day for 50 days and then throws away 39. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock XC] A shop sells 25 apples a day for 50 days and then throws away 39. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 70,
+  "answer": "301",
+  "text": {
+   "en": "[en mock YC] A shop sells 13 apples a day for 26 days and then throws away 37. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock YC] A shop sells 13 apples a day for 26 days and then throws away 37. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock YC] A shop sells 13 apples a day for 26 days and then throws away 37. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock YC] A shop sells 13 apples a day for 26 days and then throws away 37. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock YC] A shop sells 13 apples a day for 26 days and then throws away 37. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock YC] A shop sells 13 apples a day for 26 days and then throws away 37. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 71,
+  "answer": "236",
+  "text": {
+   "en": "[en mock ZC] A shop sells 21 apples a day for 14 days and then throws away 58. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock ZC] A shop sells 21 apples a day for 14 days and then throws away 58. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock ZC] A shop sells 21 apples a day for 14 days and then throws away 58. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock ZC] A shop sells 21 apples a day for 14 days and then throws away 58. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock ZC] A shop sells 21 apples a day for 14 days and then throws away 58. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock ZC] A shop sells 21 apples a day for 14 days and then throws away 58. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 72,
+  "answer": "823",
+  "text": {
+   "en": "[en mock AD] A shop sells 22 apples a day for 40 days and then throws away 57. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock AD] A shop sells 22 apples a day for 40 days and then throws away 57. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock AD] A shop sells 22 apples a day for 40 days and then throws away 57. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock AD] A shop sells 22 apples a day for 40 days and then throws away 57. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock AD] A shop sells 22 apples a day for 40 days and then throws away 57. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock AD] A shop sells 22 apples a day for 40 days and then throws away 57. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2+n3"
+ },
+ {
+  "index": 73,
+  "answer": "2381",
+  "text": {
+   "en": "[en mock BD] A shop sells 44 apples a day for 55 days and then throws away 39. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock BD] A shop sells 44 apples a day for 55 days and then throws away 39. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock BD] A shop sells 44 apples a day for 55 days and then throws away 39. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock BD] A shop sells 44 apples a day for 55 days and then throws away 39. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock BD] A shop sells 44 apples a day for 55 days and then throws away 39. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock BD] A shop sells 44 apples a day for 55 days and then throws away 39. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 74,
+  "answer": "1144",
+  "text": {
+   "en": "[en mock CD] A shop sells 46 apples a day for 26 days and then throws away 52. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock CD] A shop sells 46 apples a day for 26 days and then throws away 52. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock CD] A shop sells 46 apples a day for 26 days and then throws away 52. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock CD] A shop sells 46 apples a day for 26 days and then throws away 52. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock CD] A shop sells 46 apples a day for 26 days and then throws away 52. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock CD] A shop sells 46 apples a day for 26 days and then throws away 52. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 75,
+  "answer": "2480",
+  "text": {
+   "en": "[en mock DD] A shop sells 56 apples a day for 45 days and then throws away 40. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock DD] A shop sells 56 apples a day for 45 days and then throws away 40. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock DD] A shop sells 56 apples a day for 45 days and then throws away 40. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock DD] A shop sells 56 apples a day for 45 days and then throws away 40. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock DD] A shop sells 56 apples a day for 45 days and then throws away 40. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock DD] A shop sells 56 apples a day for 45 days and then throws away 40. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 76,
+  "answer": "1117",
+  "text": {
+   "en": "[en mock ED] A shop sells 26 apples a day for 45 days and then throws away 53. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock ED] A shop sells 26 apples a day for 45 days and then throws away 53. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock ED] A shop sells 26 apples a day for 45 days and then throws away 53. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock ED] A shop sells 26 apples a day for 45 days and then throws away 53. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock ED] A shop sells 26 apples a day for 45 days and then throws away 53. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock ED] A shop sells 26 apples a day for 45 days and then throws away 53. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 77,
+  "answer": "426",
+  "text": {
+   "en": "[en mock FD] A shop sells 13 apples a day for 37 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock FD] A shop sells 13 apples a day for 37 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock FD] A shop sells 13 apples a day for 37 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock FD] A shop sells 13 apples a day for 37 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock FD] A shop sells 13 apples a day for 37 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock FD] A shop sells 13 apples a day for 37 days and then throws away 55. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 78,
+  "answer": "1482",
+  "text": {
+   "en": "[en mock GD] A shop sells 48 apples a day for 32 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock GD] A shop sells 48 apples a day for 32 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock GD] A shop sells 48 apples a day for 32 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock GD] A shop sells 48 apples a day for 32 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock GD] A shop sells 48 apples a day for 32 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock GD] A shop sells 48 apples a day for 32 days and then throws away 54. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 79,
+  "answer": "2013",
+  "text": {
+   "en": "[en mock HD] A shop sells 52 apples a day for 39 days and then throws away 15. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock HD] A shop sells 52 apples a day for 39 days and then throws away 15. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock HD] A shop sells 52 apples a day for 39 days and then throws away 15. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock HD] A shop sells 52 apples a day for 39 days and then throws away 15. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock HD] A shop sells 52 apples a day for 39 days and then throws away 15. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock HD] A shop sells 52 apples a day for 39 days and then throws away 15. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 80,
+  "answer": "1809",
+  "text": {
+   "en": "[en mock JD] A shop sells 59 apples a day for 31 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock JD] A shop sells 59 apples a day for 31 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock JD] A shop sells 59 apples a day for 31 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock JD] A shop sells 59 apples a day for 31 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock JD] A shop sells 59 apples a day for 31 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock JD] A shop sells 59 apples a day for 31 days and then throws away 20. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 81,
+  "answer": "344",
+  "text": {
+   "en": "[en mock KD] A shop sells 25 apples a day for 15 days and then throws away 31. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock KD] A shop sells 25 apples a day for 15 days and then throws away 31. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock KD] A shop sells 25 apples a day for 15 days and then throws away 31. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock KD] A shop sells 25 apples a day for 15 days and then throws away 31. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock KD] A shop sells 25 apples a day for 15 days and then throws away 31. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock KD] A shop sells 25 apples a day for 15 days and then throws away 31. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 82,
+  "answer": "437",
+  "text": {
+   "en": "[en mock LD] A shop sells 16 apples a day for 31 days and then throws away 59. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock LD] A shop sells 16 apples a day for 31 days and then throws away 59. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock LD] A shop sells 16 apples a day for 31 days and then throws away 59. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock LD] A shop sells 16 apples a day for 31 days and then throws away 59. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock LD] A shop sells 16 apples a day for 31 days and then throws away 59. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock LD] A shop sells 16 apples a day for 31 days and then throws away 59. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 83,
+  "answer": "788",
+  "text": {
+   "en": "[en mock MD] A shop sells 22 apples a day for 38 days and then throws away 48. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock MD] A shop sells 22 apples a day for 38 days and then throws away 48. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock MD] A shop sells 22 apples a day for 38 days and then throws away 48. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock MD] A shop sells 22 apples a day for 38 days and then throws away 48. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock MD] A shop sells 22 apples a day for 38 days and then throws away 48. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock MD] A shop sells 22 apples a day for 38 days and then throws away 48. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 84,
+  "answer": "548",
+  "text": {
+   "en": "[en mock ND] A shop sells 28 apples a day for 20 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock ND] A shop sells 28 apples a day for 20 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock ND] A shop sells 28 apples a day for 20 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock ND] A shop sells 28 apples a day for 20 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock ND] A shop sells 28 apples a day for 20 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock ND] A shop sells 28 apples a day for 20 days and then throws away 12. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2+n3"
+ },
+ {
+  "index": 85,
+  "answer": "609",
+  "text": {
+   "en": "[en mock PD] A shop sells 47 apples a day for 14 days and then throws away 49. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock PD] A shop sells 47 apples a day for 14 days and then throws away 49. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock PD] A shop sells 47 apples a day for 14 days and then throws away 49. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock PD] A shop sells 47 apples a day for 14 days and then throws away 49. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock PD] A shop sells 47 apples a day for 14 days and then throws away 49. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock PD] A shop sells 47 apples a day for 14 days and then throws away 49. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 86,
+  "answer": "1159",
+  "text": {
+   "en": "[en mock QD] A shop sells 25 apples a day for 48 days and then throws away 41. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock QD] A shop sells 25 apples a day for 48 days and then throws away 41. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock QD] A shop sells 25 apples a day for 48 days and then throws away 41. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock QD] A shop sells 25 apples a day for 48 days and then throws away 41. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock QD] A shop sells 25 apples a day for 48 days and then throws away 41. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock QD] A shop sells 25 apples a day for 48 days and then throws away 41. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 87,
+  "answer": "1203",
+  "text": {
+   "en": "[en mock RD] A shop sells 22 apples a day for 57 days and then throws away 51. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock RD] A shop sells 22 apples a day for 57 days and then throws away 51. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock RD] A shop sells 22 apples a day for 57 days and then throws away 51. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock RD] A shop sells 22 apples a day for 57 days and then throws away 51. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock RD] A shop sells 22 apples a day for 57 days and then throws away 51. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock RD] A shop sells 22 apples a day for 57 days and then throws away 51. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 88,
+  "answer": "580",
+  "text": {
+   "en": "[en mock SD] A shop sells 44 apples a day for 14 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock SD] A shop sells 44 apples a day for 14 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock SD] A shop sells 44 apples a day for 14 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock SD] A shop sells 44 apples a day for 14 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock SD] A shop sells 44 apples a day for 14 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock SD] A shop sells 44 apples a day for 14 days and then throws away 36. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 89,
+  "answer": "798",
+  "text": {
+   "en": "[en mock TD] A shop sells 24 apples a day for 34 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock TD] A shop sells 24 apples a day for 34 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock TD] A shop sells 24 apples a day for 34 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock TD] A shop sells 24 apples a day for 34 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock TD] A shop sells 24 apples a day for 34 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock TD] A shop sells 24 apples a day for 34 days and then throws away 18. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 90,
+  "answer": "1145",
+  "text": {
+   "en": "[en mock UD] A shop sells 25 apples a day for 48 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock UD] A shop sells 25 apples a day for 48 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock UD] A shop sells 25 apples a day for 48 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock UD] A shop sells 25 apples a day for 48 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock UD] A shop sells 25 apples a day for 48 days and then throws away 55. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock UD] A shop sells 25 apples a day for 48 days and then throws away 55. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 91,
+  "answer": "1887",
+  "text": {
+   "en": "[en mock VD] A shop sells 39 apples a day for 49 days and then throws away 24. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock VD] A shop sells 39 apples a day for 49 days and then throws away 24. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock VD] A shop sells 39 apples a day for 49 days and then throws away 24. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock VD] A shop sells 39 apples a day for 49 days and then throws away 24. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock VD] A shop sells 39 apples a day for 49 days and then throws away 24. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock VD] A shop sells 39 apples a day for 49 days and then throws away 24. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 92,
+  "answer": "720",
+  "text": {
+   "en": "[en mock WD] A shop sells 43 apples a day for 18 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock WD] A shop sells 43 apples a day for 18 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock WD] A shop sells 43 apples a day for 18 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock WD] A shop sells 43 apples a day for 18 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock WD] A shop sells 43 apples a day for 18 days and then throws away 54. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock WD] A shop sells 43 apples a day for 18 days and then throws away 54. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 93,
+  "answer": "1036",
+  "text": {
+   "en": "[en mock XD] A shop sells 36 apples a day for 30 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock XD] A shop sells 36 apples a day for 30 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock XD] A shop sells 36 apples a day for 30 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock XD] A shop sells 36 apples a day for 30 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock XD] A shop sells 36 apples a day for 30 days and then throws away 44. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock XD] A shop sells 36 apples a day for 30 days and then throws away 44. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 94,
+  "answer": "527",
+  "text": {
+   "en": "[en mock YD] A shop sells 43 apples a day for 13 days and then throws away 32. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock YD] A shop sells 43 apples a day for 13 days and then throws away 32. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock YD] A shop sells 43 apples a day for 13 days and then throws away 32. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock YD] A shop sells 43 apples a day for 13 days and then throws away 32. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock YD] A shop sells 43 apples a day for 13 days and then throws away 32. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock YD] A shop sells 43 apples a day for 13 days and then throws away 32. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 95,
+  "answer": "1857",
+  "text": {
+   "en": "[en mock ZD] A shop sells 51 apples a day for 37 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock ZD] A shop sells 51 apples a day for 37 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock ZD] A shop sells 51 apples a day for 37 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock ZD] A shop sells 51 apples a day for 37 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock ZD] A shop sells 51 apples a day for 37 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock ZD] A shop sells 51 apples a day for 37 days and then throws away 30. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 96,
+  "answer": "262",
+  "text": {
+   "en": "[en mock AE] A shop sells 13 apples a day for 22 days and then throws away 24. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock AE] A shop sells 13 apples a day for 22 days and then throws away 24. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock AE] A shop sells 13 apples a day for 22 days and then throws away 24. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock AE] A shop sells 13 apples a day for 22 days and then throws away 24. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock AE] A shop sells 13 apples a day for 22 days and then throws away 24. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock AE] A shop sells 13 apples a day for 22 days and then throws away 24. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2+n3"
+ },
+ {
+  "index": 97,
+  "answer": "1516",
+  "text": {
+   "en": "[en mock BE] A shop sells 32 apples a day for 48 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock BE] A shop sells 32 apples a day for 48 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock BE] A shop sells 32 apples a day for 48 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock BE] A shop sells 32 apples a day for 48 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock BE] A shop sells 32 apples a day for 48 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock BE] A shop sells 32 apples a day for 48 days and then throws away 20. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 98,
+  "answer": "1262",
+  "text": {
+   "en": "[en mock CE] A shop sells 33 apples a day for 39 days and then throws away 25. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock CE] A shop sells 33 apples a day for 39 days and then throws away 25. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock CE] A shop sells 33 apples a day for 39 days and then throws away 25. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock CE] A shop sells 33 apples a day for 39 days and then throws away 25. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock CE] A shop sells 33 apples a day for 39 days and then throws away 25. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock CE] A shop sells 33 apples a day for 39 days and then throws away 25. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 99,
+  "answer": "1577",
+  "text": {
+   "en": "[en mock DE] A shop sells 29 apples a day for 55 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock DE] A shop sells 29 apples a day for 55 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock DE] A shop sells 29 apples a day for 55 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock DE] A shop sells 29 apples a day for 55 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock DE] A shop sells 29 apples a day for 55 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock DE] A shop sells 29 apples a day for 55 days and then throws away 18. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 100,
+  "answer": "1658",
+  "text": {
+   "en": "[en mock EE] A shop sells 36 apples a day for 47 days and then throws away 34. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock EE] A shop sells 36 apples a day for 47 days and then throws away 34. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock EE] A shop sells 36 apples a day for 47 days and then throws away 34. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock EE] A shop sells 36 apples a day for 47 days and then throws away 34. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock EE] A shop sells 36 apples a day for 47 days and then throws away 34. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock EE] A shop sells 36 apples a day for 47 days and then throws away 34. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 101,
+  "answer": "2487",
+  "text": {
+   "en": "[en mock FE] A shop sells 55 apples a day for 46 days and then throws away 43. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock FE] A shop sells 55 apples a day for 46 days and then throws away 43. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock FE] A shop sells 55 apples a day for 46 days and then throws away 43. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock FE] A shop sells 55 apples a day for 46 days and then throws away 43. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock FE] A shop sells 55 apples a day for 46 days and then throws away 43. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock FE] A shop sells 55 apples a day for 46 days and then throws away 43. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 102,
+  "answer": "1226",
+  "text": {
+   "en": "[en mock GE] A shop sells 46 apples a day for 27 days and then throws away 16. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock GE] A shop sells 46 apples a day for 27 days and then throws away 16. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock GE] A shop sells 46 apples a day for 27 days and then throws away 16. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock GE] A shop sells 46 apples a day for 27 days and then throws away 16. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock GE] A shop sells 46 apples a day for 27 days and then throws away 16. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock GE] A shop sells 46 apples a day for 27 days and then throws away 16. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 103,
+  "answer": "795",
+  "text": {
+   "en": "[en mock HE] A shop sells 58 apples a day for 14 days and then throws away 17. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock HE] A shop sells 58 apples a day for 14 days and then throws away 17. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock HE] A shop sells 58 apples a day for 14 days and then throws away 17. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock HE] A shop sells 58 apples a day for 14 days and then throws away 17. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock HE] A shop sells 58 apples a day for 14 days and then throws away 17. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock HE] A shop sells 58 apples a day for 14 days and then throws away 17. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 104,
+  "answer": "394",
+  "text": {
+   "en": "[en mock JE] A shop sells 20 apples a day for 22 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock JE] A shop sells 20 apples a day for 22 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock JE] A shop sells 20 apples a day for 22 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock JE] A shop sells 20 apples a day for 22 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock JE] A shop sells 20 apples a day for 22 days and then throws away 46. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock JE] A shop sells 20 apples a day for 22 days and then throws away 46. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 105,
+  "answer": "692",
+  "text": {
+   "en": "[en mock KE] A shop sells 25 apples a day for 29 days and then throws away 33. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock KE] A shop sells 25 apples a day for 29 days and then throws away 33. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock KE] A shop sells 25 apples a day for 29 days and then throws away 33. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock KE] A shop sells 25 apples a day for 29 days and then throws away 33. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock KE] A shop sells 25 apples a day for 29 days and then throws away 33. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock KE] A shop sells 25 apples a day for 29 days and then throws away 33. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 106,
+  "answer": "2172",
+  "text": {
+   "en": "[en mock LE] A shop sells 50 apples a day for 44 days and then throws away 28. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock LE] A shop sells 50 apples a day for 44 days and then throws away 28. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock LE] A shop sells 50 apples a day for 44 days and then throws away 28. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock LE] A shop sells 50 apples a day for 44 days and then throws away 28. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock LE] A shop sells 50 apples a day for 44 days and then throws away 28. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock LE] A shop sells 50 apples a day for 44 days and then throws away 28. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 107,
+  "answer": "1136",
+  "text": {
+   "en": "[en mock ME] A shop sells 35 apples a day for 33 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock ME] A shop sells 35 apples a day for 33 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock ME] A shop sells 35 apples a day for 33 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock ME] A shop sells 35 apples a day for 33 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock ME] A shop sells 35 apples a day for 33 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock ME] A shop sells 35 apples a day for 33 days and then throws away 19. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 108,
+  "answer": "760",
+  "text": {
+   "en": "[en mock NE] A shop sells 30 apples a day for 27 days and then throws away 50. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock NE] A shop sells 30 apples a day for 27 days and then throws away 50. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock NE] A shop sells 30 apples a day for 27 days and then throws away 50. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock NE] A shop sells 30 apples a day for 27 days and then throws away 50. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock NE] A shop sells 30 apples a day for 27 days and then throws away 50. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock NE] A shop sells 30 apples a day for 27 days and then throws away 50. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2+n3"
+ },
+ {
+  "index": 109,
+  "answer": "2431",
+  "text": {
+   "en": "[en mock PE] A shop sells 57 apples a day for 43 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock PE] A shop sells 57 apples a day for 43 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock PE] A shop sells 57 apples a day for 43 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock PE] A shop sells 57 apples a day for 43 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock PE] A shop sells 57 apples a day for 43 days and then throws away 20. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock PE] A shop sells 57 apples a day for 43 days and then throws away 20. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 110,
+  "answer": "2285",
+  "text": {
+   "en": "[en mock QE] A shop sells 49 apples a day for 47 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock QE] A shop sells 49 apples a day for 47 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock QE] A shop sells 49 apples a day for 47 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock QE] A shop sells 49 apples a day for 47 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock QE] A shop sells 49 apples a day for 47 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock QE] A shop sells 49 apples a day for 47 days and then throws away 18. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 111,
+  "answer": "410",
+  "text": {
+   "en": "[en mock RE] A shop sells 32 apples a day for 14 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock RE] A shop sells 32 apples a day for 14 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock RE] A shop sells 32 apples a day for 14 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock RE] A shop sells 32 apples a day for 14 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock RE] A shop sells 32 apples a day for 14 days and then throws away 38. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock RE] A shop sells 32 apples a day for 14 days and then throws away 38. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 112,
+  "answer": "555",
+  "text": {
+   "en": "[en mock SE] A shop sells 16 apples a day for 36 days and then throws away 21. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock SE] A shop sells 16 apples a day for 36 days and then throws away 21. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock SE] A shop sells 16 apples a day for 36 days and then throws away 21. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock SE] A shop sells 16 apples a day for 36 days and then throws away 21. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock SE] A shop sells 16 apples a day for 36 days and then throws away 21. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock SE] A shop sells 16 apples a day for 36 days and then throws away 21. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 113,
+  "answer": "641",
+  "text": {
+   "en": "[en mock TE] A shop sells 20 apples a day for 33 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock TE] A shop sells 20 apples a day for 33 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock TE] A shop sells 20 apples a day for 33 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock TE] A shop sells 20 apples a day for 33 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock TE] A shop sells 20 apples a day for 33 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock TE] A shop sells 20 apples a day for 33 days and then throws away 19. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 114,
+  "answer": "2463",
+  "text": {
+   "en": "[en mock UE] A shop sells 51 apples a day for 49 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock UE] A shop sells 51 apples a day for 49 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock UE] A shop sells 51 apples a day for 49 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock UE] A shop sells 51 apples a day for 49 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock UE] A shop sells 51 apples a day for 49 days and then throws away 36. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock UE] A shop sells 51 apples a day for 49 days and then throws away 36. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 115,
+  "answer": "721",
+  "text": {
+   "en": "[en mock VE] A shop sells 16 apples a day for 48 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock VE] A shop sells 16 apples a day for 48 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock VE] A shop sells 16 apples a day for 48 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock VE] A shop sells 16 apples a day for 48 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock VE] A shop sells 16 apples a day for 48 days and then throws away 47. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock VE] A shop sells 16 apples a day for 48 days and then throws away 47. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 116,
+  "answer": "1231",
+  "text": {
+   "en": "[en mock WE] A shop sells 26 apples a day for 48 days and then throws away 17. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock WE] A shop sells 26 apples a day for 48 days and then throws away 17. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock WE] A shop sells 26 apples a day for 48 days and then throws away 17. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock WE] A shop sells 26 apples a day for 48 days and then throws away 17. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock WE] A shop sells 26 apples a day for 48 days and then throws away 17. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock WE] A shop sells 26 apples a day for 48 days and then throws away 17. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 117,
+  "answer": "985",
+  "text": {
+   "en": "[en mock XE] A shop sells 29 apples a day for 35 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock XE] A shop sells 29 apples a day for 35 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock XE] A shop sells 29 apples a day for 35 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock XE] A shop sells 29 apples a day for 35 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock XE] A shop sells 29 apples a day for 35 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock XE] A shop sells 29 apples a day for 35 days and then throws away 30. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 118,
+  "answer": "2189",
+  "text": {
+   "en": "[en mock YE] A shop sells 48 apples a day for 46 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock YE] A shop sells 48 apples a day for 46 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock YE] A shop sells 48 apples a day for 46 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock YE] A shop sells 48 apples a day for 46 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock YE] A shop sells 48 apples a day for 46 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock YE] A shop sells 48 apples a day for 46 days and then throws away 19. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 119,
+  "answer": "1171",
+  "text": {
+   "en": "[en mock ZE] A shop sells 41 apples a day for 29 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock ZE] A shop sells 41 apples a day for 29 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock ZE] A shop sells 41 apples a day for 29 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock ZE] A shop sells 41 apples a day for 29 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock ZE] A shop sells 41 apples a day for 29 days and then throws away 18. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock ZE] A shop sells 41 apples a day for 29 days and then throws away 18. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 120,
+  "answer": "408",
+  "text": {
+   "en": "[en mock AF] A shop sells 14 apples a day for 30 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock AF] A shop sells 14 apples a day for 30 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock AF] A shop sells 14 apples a day for 30 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock AF] A shop sells 14 apples a day for 30 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock AF] A shop sells 14 apples a day for 30 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock AF] A shop sells 14 apples a day for 30 days and then throws away 12. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2+n3"
+ },
+ {
+  "index": 121,
+  "answer": "2742",
+  "text": {
+   "en": "[en mock BF] A shop sells 51 apples a day for 54 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock BF] A shop sells 51 apples a day for 54 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock BF] A shop sells 51 apples a day for 54 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock BF] A shop sells 51 apples a day for 54 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock BF] A shop sells 51 apples a day for 54 days and then throws away 12. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock BF] A shop sells 51 apples a day for 54 days and then throws away 12. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 122,
+  "answer": "627",
+  "text": {
+   "en": "[en mock CF] A shop sells 17 apples a day for 38 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock CF] A shop sells 17 apples a day for 38 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock CF] A shop sells 17 apples a day for 38 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock CF] A shop sells 17 apples a day for 38 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock CF] A shop sells 17 apples a day for 38 days and then throws away 19. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock CF] A shop sells 17 apples a day for 38 days and then throws away 19. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 123,
+  "answer": "309",
+  "text": {
+   "en": "[en mock DF] A shop sells 14 apples a day for 24 days and then throws away 27. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock DF] A shop sells 14 apples a day for 24 days and then throws away 27. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock DF] A shop sells 14 apples a day for 24 days and then throws away 27. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock DF] A shop sells 14 apples a day for 24 days and then throws away 27. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock DF] A shop sells 14 apples a day for 24 days and then throws away 27. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock DF] A shop sells 14 apples a day for 24 days and then throws away 27. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 124,
+  "answer": "1840",
+  "text": {
+   "en": "[en mock EF] A shop sells 49 apples a day for 38 days and then throws away 22. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock EF] A shop sells 49 apples a day for 38 days and then throws away 22. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock EF] A shop sells 49 apples a day for 38 days and then throws away 22. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock EF] A shop sells 49 apples a day for 38 days and then throws away 22. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock EF] A shop sells 49 apples a day for 38 days and then throws away 22. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock EF] A shop sells 49 apples a day for 38 days and then throws away 22. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 125,
+  "answer": "738",
+  "text": {
+   "en": "[en mock FF] A shop sells 19 apples a day for 40 days and then throws away 22. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock FF] A shop sells 19 apples a day for 40 days and then throws away 22. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock FF] A shop sells 19 apples a day for 40 days and then throws away 22. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock FF] A shop sells 19 apples a day for 40 days and then throws away 22. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock FF] A shop sells 19 apples a day for 40 days and then throws away 22. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock FF] A shop sells 19 apples a day for 40 days and then throws away 22. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 126,
+  "answer": "1463",
+  "text": {
+   "en": "[en mock GF] A shop sells 55 apples a day for 27 days and then throws away 22. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock GF] A shop sells 55 apples a day for 27 days and then throws away 22. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock GF] A shop sells 55 apples a day for 27 days and then throws away 22. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock GF] A shop sells 55 apples a day for 27 days and then throws away 22. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock GF] A shop sells 55 apples a day for 27 days and then throws away 22. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock GF] A shop sells 55 apples a day for 27 days and then throws away 22. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 127,
+  "answer": "1023",
+  "text": {
+   "en": "[en mock HF] A shop sells 59 apples a day for 18 days and then throws away 39. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock HF] A shop sells 59 apples a day for 18 days and then throws away 39. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock HF] A shop sells 59 apples a day for 18 days and then throws away 39. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock HF] A shop sells 59 apples a day for 18 days and then throws away 39. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock HF] A shop sells 59 apples a day for 18 days and then throws away 39. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock HF] A shop sells 59 apples a day for 18 days and then throws away 39. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 128,
+  "answer": "1626",
+  "text": {
+   "en": "[en mock JF] A shop sells 36 apples a day for 46 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock JF] A shop sells 36 apples a day for 46 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock JF] A shop sells 36 apples a day for 46 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock JF] A shop sells 36 apples a day for 46 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock JF] A shop sells 36 apples a day for 46 days and then throws away 30. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock JF] A shop sells 36 apples a day for 46 days and then throws away 30. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ },
+ {
+  "index": 129,
+  "answer": "1259",
+  "text": {
+   "en": "[en mock KF] A shop sells 47 apples a day for 28 days and then throws away 57. How many apples is that in total after removing the thrown ones?",
+   "zh-TW": "[zh-TW mock KF] A shop sells 47 apples a day for 28 days and then throws away 57. How many apples is that in total after removing the thrown ones?",
+   "bn": "[bn mock KF] A shop sells 47 apples a day for 28 days and then throws away 57. How many apples is that in total after removing the thrown ones?",
+   "yo": "[yo mock KF] A shop sells 47 apples a day for 28 days and then throws away 57. How many apples is that in total after removing the thrown ones?",
+   "hi": "[hi mock KF] A shop sells 47 apples a day for 28 days and then throws away 57. How many apples is that in total after removing the thrown ones?",
+   "sw": "[sw mock KF] A shop sells 47 apples a day for 28 days and then throws away 57. How many apples is that in total after removing the thrown ones?"
+  },
+  "mock_formula": "n1*n2-n3"
+ }
+]

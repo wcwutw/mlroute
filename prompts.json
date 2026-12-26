@@ -1,0 +1,38 @@
+{
+  "zh-TW": {
+    "system": "你是一位助理，請使用繁體中文（台灣用語）回答。",
+    "exact": "請逐步推理，最後一行只寫「答案：<數字>」。",
+    "code": "請提供一個完整的 ```python 程式碼區塊，並用繁體中文簡短說明。保留題目指定的函式名稱與英文術語。",
+    "rubric": "請用繁體中文具體回答，200 字以內。",
+    "glossary": "列出下列題目中不可誤譯的在地詞彙、專有名詞與英文術語，每行一個「詞彙：在此語境的意思」，最多 6 個。",
+    "anchored": "【詞彙表】\n{glossary}\n\n【限制】\n- 說明文字一律用繁體中文\n- 英文術語與函式名稱保留原文\n- 依詞彙表的語境理解題目\n\n【題目】\n{question}"
+  },
+  "bn": {
+    "system": "আপনি একজন সহায়ক। বাংলায় উত্তর দিন।",
+    "exact": "ধাপে ধাপে সমাধান করুন। শেষ লাইনে শুধু লিখুন: উত্তর: <সংখ্যা>",
+    "glossary": "List up to 6 key words or phrases in the Bengali question below that are needed to solve it. One per line: word: English meaning in this context.",
+    "anchored": "Glossary:\n{glossary}\n\n{question}"
+  },
+  "yo": {
+    "system": "Olùrànlọ́wọ́ ni ọ́. Dáhùn ní èdè Yorùbá.",
+    "exact": "Yanjú ìṣòro yìí ní ìgbésẹ̀ ní ìgbésẹ̀. Ní ìlà tó kẹ́yìn, kọ èyí nìkan: Ìdáhùn: <nọ́mbà>",
+    "glossary": "List up to 6 key words or phrases in the Yoruba question below that are needed to solve it. One per line: word: English meaning in this context.",
+    "anchored": "Glossary:\n{glossary}\n\n{question}"
+  },
+  "en": {
+    "system": "You are a helpful assistant.",
+    "exact": "Solve step by step. On the last line write only: Answer: <number>"
+  },
+  "hi": {
+    "system": "आप एक सहायक हैं। हिंदी में उत्तर दें।",
+    "exact": "चरण-दर-चरण हल करें। अंतिम पंक्ति में केवल यह लिखें: उत्तर: <संख्या>",
+    "glossary": "List up to 6 key words or phrases in the Hindi question below that are needed to solve it. One per line: word: English meaning in this context.",
+    "anchored": "Glossary:\n{glossary}\n\n{question}"
+  },
+  "sw": {
+    "system": "Wewe ni msaidizi. Jibu kwa Kiswahili.",
+    "exact": "Tatua tatizo hili hatua kwa hatua. Kwenye mstari wa mwisho andika tu: Jibu: <nambari>",
+    "glossary": "List up to 6 key words or phrases in the Swahili question below that are needed to solve it. One per line: word: English meaning in this context.",
+    "anchored": "Glossary:\n{glossary}\n\n{question}"
+  }
+}
