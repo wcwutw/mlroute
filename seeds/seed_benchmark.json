@@ -254,5 +254,85 @@
       "top_k"
     ],
     "expected_failure_mode": "說明文字漂移成英文"
+  },
+  {
+    "id": "math_000_bn",
+    "phenomenon": "non_en_multistep_reasoning",
+    "language": "bn",
+    "corpus_index": 0,
+    "prompt": "জেনেটের হাঁসগুলি প্রতিদিন 16টি করে ডিম পাড়ে। তিনি প্রতিদিন প্রাতরাশে তিনটি করে ডিম খান এবং বন্ধুদের জন্য প্রতিদিন চারটি ডিম দিয়ে মাফিন তৈরি করেন। অবশিষ্ট হাঁসের ডিমগুলি তিনি প্রতিদিন কৃষকদের বাজারে প্রতি ডিম $2 দরে বিক্রয় করেন। তিনি কৃষকদের বাজারে প্রতিদিন কত ডলার উপার্জন করেন?",
+    "verification_type": "exact",
+    "ground_truth": "18",
+    "expected_failure_mode": "沒讀懂題目中的數量關係，因此列錯算式"
+  },
+  {
+    "id": "math_021_hi",
+    "phenomenon": "non_en_multistep_reasoning",
+    "language": "hi",
+    "corpus_index": 21,
+    "prompt": "रेमंड और सामंथा चचेरे भाई-बहन हैं। रेमंड का जन्म सामंथा से 6 साल पहले हुआ था। रेमंड को 23 साल की उम्र में एक बेटा हुआ था। अगर सामंथा अब 31 साल की है, तो रेमंड के बेटे का जन्म कितने साल पहले हुआ था?",
+    "verification_type": "exact",
+    "ground_truth": "14",
+    "expected_failure_mode": "沒讀懂題目中的數量關係，因此列錯算式"
+  },
+  {
+    "id": "math_057_sw",
+    "phenomenon": "non_en_multistep_reasoning",
+    "language": "sw",
+    "corpus_index": 57,
+    "prompt": "Daraja la mbao linaweza kubeba pauni zisizozidi 5000. Lori la uwasilishaji lililojaa na maboksi yanayofanana, kila boksi likiwa na uzani wa pauni 15, litapita juu ya daraja hilo. Jumla ya uzani wa dereva na lori tupu ni pauni 3755. Idadi ya juu zaidi ya maboksi yanayoweza kupakiwa kwenye lori bila kuzidi kikomo cha uzani wa daraja hilo ni ngapi?",
+    "verification_type": "exact",
+    "ground_truth": "83",
+    "expected_failure_mode": "沒讀懂題目中的數量關係，因此列錯算式"
+  },
+  {
+    "id": "math_088_yo",
+    "phenomenon": "non_en_multistep_reasoning",
+    "language": "yo",
+    "corpus_index": 88,
+    "prompt": "Àwo orin Marilyn àkọ́kọ́ tà ní ìlọ́po 10 ẹ̀dà ju tí Harald lọ. Tí wọ́n bá ta ẹ̀dà 88,000 ní àpapọ̀, ẹ̀dà mélòó ni Harald tà?",
+    "verification_type": "exact",
+    "ground_truth": "8000",
+    "expected_failure_mode": "沒讀懂題目中的數量關係，因此列錯算式"
+  },
+  {
+    "id": "math_120_bn",
+    "phenomenon": "non_en_multistep_reasoning",
+    "language": "bn",
+    "corpus_index": 120,
+    "prompt": "মিগুয়েল তার আঁকার জন্য এক সপ্তাহে 2টি কাগজের প্যাড ব্যবহার করে। যদি একটি কাগজের প্যাডে যদি 30টি পৃষ্ঠা থাকে, তবে প্রতি মাসে সে কতগুলি পৃষ্ঠা ব্যবহার করে?",
+    "verification_type": "exact",
+    "ground_truth": "240",
+    "expected_failure_mode": "沒讀懂題目中的數量關係，因此列錯算式"
+  },
+  {
+    "id": "math_156_hi",
+    "phenomenon": "non_en_multistep_reasoning",
+    "language": "hi",
+    "corpus_index": 156,
+    "prompt": "चिड़ियाघर का रखवाला चिड़ियाघर के सभी वानरों को खाना खिलाता है। वह हर 2 महीने में एक स्थानीय खेत से सभी केले मंगवाता है। अगर बंदरों को 200 केले चाहिए, गोरिल्ला को 400 केले चाहिए, और बबून को हर महीने 100 केले चाहिए, तो 2 महीने तक चलने के लिए उसे कितने केले मंगवाने होंगे?",
+    "verification_type": "exact",
+    "ground_truth": "1400",
+    "expected_failure_mode": "沒讀懂題目中的數量關係，因此列錯算式"
+  },
+  {
+    "id": "math_199_sw",
+    "phenomenon": "non_en_multistep_reasoning",
+    "language": "sw",
+    "corpus_index": 199,
+    "prompt": "Mark ni mhariri wa nakala. Anahariri idadi inayotoshana ya sentensi kila wiki kwa ajili ya wachapishaji wawili tofauti, ambao kila mmoja anamlipa kwa kiwango tofauti kwa kila sentensi. Mchapishaji B anamlipa Mark mara mbili ya kile Mchapishaji A humlipa. Mark anahariri jumla ya sentensi 1000 kila wiki, na Publisher A humlipa senti 5 kwa kila sentensi. Mark hutengeneza pesa ngapi kwa wiki, kwa senti?",
+    "verification_type": "exact",
+    "ground_truth": "7500",
+    "expected_failure_mode": "沒讀懂題目中的數量關係，因此列錯算式"
+  },
+  {
+    "id": "math_230_yo",
+    "phenomenon": "non_en_multistep_reasoning",
+    "language": "yo",
+    "corpus_index": 230,
+    "prompt": "Mark ra ọkọ̀ ayọ́kẹ́lẹ́ 12 fún ilé ìṣe rẹ‌. Iye ọkọ kọ‌ọ‌kan jẹ‌ $20,000. Ó sàn owó-orí 10% lórí àwọn ọkọ̀ ayọ́kẹ́lẹ́ náà pẹ‌lú u $1000 míràn fún ìforúkọsílẹ‌ ọ‌kọ‌ọ‌kan wọn. Èló ló san fún gbogbo rẹ‌?",
+    "verification_type": "exact",
+    "ground_truth": "276000",
+    "expected_failure_mode": "沒讀懂題目中的數量關係，因此列錯算式"
   }
 ]
