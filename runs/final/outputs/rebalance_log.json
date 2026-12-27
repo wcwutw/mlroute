@@ -1,0 +1,401 @@
+{
+  "policy": {
+    "prune_threshold_improvement": 0.05,
+    "top_k_branches_for_round_2": 2,
+    "cost_penalty_per_extra_call": 0.01
+  },
+  "decisions": [
+    {
+      "branch": "qwen/math_hi/always_translate",
+      "model": "qwen",
+      "cell": "math_hi",
+      "strategy": "always_translate",
+      "gain": 0.125,
+      "ci": [
+        0.04938271604938271,
+        0.20512820512820512
+      ],
+      "n": 80,
+      "score": 0.115,
+      "action": "hold",
+      "reason": "未達剪枝標準，但排名第 4，預算已分配完"
+    },
+    {
+      "branch": "qwen/math_hi/glossary_anchor",
+      "model": "qwen",
+      "cell": "math_hi",
+      "strategy": "glossary_anchor",
+      "gain": -0.075,
+      "ci": [
+        -0.1728395061728395,
+        0.025
+      ],
+      "n": 80,
+      "score": -0.08499999999999999,
+      "action": "prune",
+      "reason": "90% CI 上界 +0.025 低於門檻 +0.050"
+    },
+    {
+      "branch": "qwen/math_sw/always_translate",
+      "model": "qwen",
+      "cell": "math_sw",
+      "strategy": "always_translate",
+      "gain": 0.0125,
+      "ci": [
+        -0.0641025641025641,
+        0.08860759493670886
+      ],
+      "n": 80,
+      "score": 0.0025000000000000005,
+      "action": "hold",
+      "reason": "未達剪枝標準，但排名第 12，預算已分配完"
+    },
+    {
+      "branch": "qwen/math_sw/glossary_anchor",
+      "model": "qwen",
+      "cell": "math_sw",
+      "strategy": "glossary_anchor",
+      "gain": 0.025,
+      "ci": [
+        -0.04938271604938271,
+        0.10126582278481013
+      ],
+      "n": 80,
+      "score": 0.015000000000000001,
+      "action": "hold",
+      "reason": "未達剪枝標準，但排名第 7，預算已分配完"
+    },
+    {
+      "branch": "qwen/math_bn/always_translate",
+      "model": "qwen",
+      "cell": "math_bn",
+      "strategy": "always_translate",
+      "gain": 0.0875,
+      "ci": [
+        -0.03614457831325301,
+        0.19753086419753085
+      ],
+      "n": 80,
+      "score": 0.0775,
+      "action": "hold",
+      "reason": "未達剪枝標準，但排名第 5，預算已分配完"
+    },
+    {
+      "branch": "qwen/math_bn/glossary_anchor",
+      "model": "qwen",
+      "cell": "math_bn",
+      "strategy": "glossary_anchor",
+      "gain": -0.0125,
+      "ci": [
+        -0.1,
+        0.08139534883720931
+      ],
+      "n": 80,
+      "score": -0.0225,
+      "action": "prune",
+      "reason": "平均增益 -0.013 不為正，且成本高於母語作答"
+    },
+    {
+      "branch": "qwen/math_yo/always_translate",
+      "model": "qwen",
+      "cell": "math_yo",
+      "strategy": "always_translate",
+      "gain": 0.025,
+      "ci": [
+        -0.05,
+        0.1
+      ],
+      "n": 40,
+      "score": 0.015000000000000001,
+      "action": "hold",
+      "reason": "未達剪枝標準，但排名第 8，預算已分配完"
+    },
+    {
+      "branch": "qwen/math_yo/glossary_anchor",
+      "model": "qwen",
+      "cell": "math_yo",
+      "strategy": "glossary_anchor",
+      "gain": 0.0,
+      "ci": [
+        -0.075,
+        0.075
+      ],
+      "n": 40,
+      "score": -0.01,
+      "action": "prune",
+      "reason": "平均增益 +0.000 不為正，且成本高於母語作答"
+    },
+    {
+      "branch": "qwen/culture_zh/always_translate",
+      "model": "qwen",
+      "cell": "culture_zh",
+      "strategy": "always_translate",
+      "gain": 0.025,
+      "ci": [
+        -0.075,
+        0.125
+      ],
+      "n": 80,
+      "score": 0.005000000000000001,
+      "action": "hold",
+      "reason": "未達剪枝標準，但排名第 9，預算已分配完"
+    },
+    {
+      "branch": "qwen/culture_zh/glossary_anchor",
+      "model": "qwen",
+      "cell": "culture_zh",
+      "strategy": "glossary_anchor",
+      "gain": -0.0875,
+      "ci": [
+        -0.175,
+        0.0
+      ],
+      "n": 80,
+      "score": -0.09749999999999999,
+      "action": "prune",
+      "reason": "90% CI 上界 +0.000 低於門檻 +0.050"
+    },
+    {
+      "branch": "qwen/code_zh/always_translate",
+      "model": "qwen",
+      "cell": "code_zh",
+      "strategy": "always_translate",
+      "gain": -0.025,
+      "ci": [
+        -0.125,
+        0.075
+      ],
+      "n": 40,
+      "score": -0.045,
+      "action": "prune",
+      "reason": "平均增益 -0.025 不為正，且成本高於母語作答"
+    },
+    {
+      "branch": "qwen/code_zh/glossary_anchor",
+      "model": "qwen",
+      "cell": "code_zh",
+      "strategy": "glossary_anchor",
+      "gain": 0.05,
+      "ci": [
+        -0.025,
+        0.125
+      ],
+      "n": 40,
+      "score": 0.04,
+      "action": "hold",
+      "reason": "未達剪枝標準，但排名第 6，預算已分配完"
+    },
+    {
+      "branch": "llama/math_hi/always_translate",
+      "model": "llama",
+      "cell": "math_hi",
+      "strategy": "always_translate",
+      "gain": 0.15,
+      "ci": [
+        0.05063291139240506,
+        0.25
+      ],
+      "n": 80,
+      "score": 0.13999999999999999,
+      "action": "promote",
+      "reason": "成本調整後分數 +0.140，進入 Round 2"
+    },
+    {
+      "branch": "llama/math_hi/glossary_anchor",
+      "model": "llama",
+      "cell": "math_hi",
+      "strategy": "glossary_anchor",
+      "gain": 0.0125,
+      "ci": [
+        -0.07692307692307693,
+        0.10126582278481013
+      ],
+      "n": 80,
+      "score": 0.0025000000000000005,
+      "action": "hold",
+      "reason": "同一模型與組合已有更好的策略晉級"
+    },
+    {
+      "branch": "llama/math_sw/always_translate",
+      "model": "llama",
+      "cell": "math_sw",
+      "strategy": "always_translate",
+      "gain": 0.2,
+      "ci": [
+        0.10843373493975904,
+        0.2987012987012987
+      ],
+      "n": 80,
+      "score": 0.19,
+      "action": "promote",
+      "reason": "成本調整後分數 +0.190，進入 Round 2"
+    },
+    {
+      "branch": "llama/math_sw/glossary_anchor",
+      "model": "llama",
+      "cell": "math_sw",
+      "strategy": "glossary_anchor",
+      "gain": 0.0,
+      "ci": [
+        -0.0759493670886076,
+        0.08433734939759036
+      ],
+      "n": 80,
+      "score": -0.01,
+      "action": "prune",
+      "reason": "平均增益 +0.000 不為正，且成本高於母語作答"
+    },
+    {
+      "branch": "llama/math_bn/always_translate",
+      "model": "llama",
+      "cell": "math_bn",
+      "strategy": "always_translate",
+      "gain": 0.125,
+      "ci": [
+        0.0375,
+        0.21518987341772153
+      ],
+      "n": 80,
+      "score": 0.115,
+      "action": "hold",
+      "reason": "未達剪枝標準，但排名第 3，預算已分配完"
+    },
+    {
+      "branch": "llama/math_bn/glossary_anchor",
+      "model": "llama",
+      "cell": "math_bn",
+      "strategy": "glossary_anchor",
+      "gain": 0.0,
+      "ci": [
+        -0.10256410256410256,
+        0.10714285714285714
+      ],
+      "n": 79,
+      "score": -0.01,
+      "action": "prune",
+      "reason": "平均增益 +0.000 不為正，且成本高於母語作答"
+    },
+    {
+      "branch": "llama/math_yo/always_translate",
+      "model": "llama",
+      "cell": "math_yo",
+      "strategy": "always_translate",
+      "gain": -0.125,
+      "ci": [
+        -0.25,
+        -0.025
+      ],
+      "n": 40,
+      "score": -0.135,
+      "action": "prune",
+      "reason": "90% CI 上界 -0.025 低於門檻 +0.050"
+    },
+    {
+      "branch": "llama/math_yo/glossary_anchor",
+      "model": "llama",
+      "cell": "math_yo",
+      "strategy": "glossary_anchor",
+      "gain": -0.1,
+      "ci": [
+        -0.2,
+        0.0
+      ],
+      "n": 40,
+      "score": -0.11,
+      "action": "prune",
+      "reason": "90% CI 上界 +0.000 低於門檻 +0.050"
+    },
+    {
+      "branch": "llama/culture_zh/always_translate",
+      "model": "llama",
+      "cell": "culture_zh",
+      "strategy": "always_translate",
+      "gain": -0.15,
+      "ci": [
+        -0.25,
+        -0.05
+      ],
+      "n": 80,
+      "score": -0.16999999999999998,
+      "action": "prune",
+      "reason": "90% CI 上界 -0.050 低於門檻 +0.050"
+    },
+    {
+      "branch": "llama/culture_zh/glossary_anchor",
+      "model": "llama",
+      "cell": "culture_zh",
+      "strategy": "glossary_anchor",
+      "gain": 0.0125,
+      "ci": [
+        -0.075,
+        0.1
+      ],
+      "n": 80,
+      "score": 0.0025000000000000005,
+      "action": "hold",
+      "reason": "未達剪枝標準，但排名第 10，預算已分配完"
+    },
+    {
+      "branch": "llama/code_zh/always_translate",
+      "model": "llama",
+      "cell": "code_zh",
+      "strategy": "always_translate",
+      "gain": 0.0,
+      "ci": [
+        -0.075,
+        0.075
+      ],
+      "n": 40,
+      "score": -0.02,
+      "action": "prune",
+      "reason": "平均增益 +0.000 不為正，且成本高於母語作答"
+    },
+    {
+      "branch": "llama/code_zh/glossary_anchor",
+      "model": "llama",
+      "cell": "code_zh",
+      "strategy": "glossary_anchor",
+      "gain": -0.075,
+      "ci": [
+        -0.15,
+        -0.025
+      ],
+      "n": 40,
+      "score": -0.08499999999999999,
+      "action": "prune",
+      "reason": "90% CI 上界 -0.025 低於門檻 +0.050"
+    }
+  ],
+  "promoted": [
+    {
+      "branch": "llama/math_sw/always_translate",
+      "model": "llama",
+      "cell": "math_sw",
+      "strategy": "always_translate",
+      "gain": 0.2,
+      "ci": [
+        0.10843373493975904,
+        0.2987012987012987
+      ],
+      "n": 80,
+      "score": 0.19,
+      "action": "promote",
+      "reason": "成本調整後分數 +0.190，進入 Round 2"
+    },
+    {
+      "branch": "llama/math_hi/always_translate",
+      "model": "llama",
+      "cell": "math_hi",
+      "strategy": "always_translate",
+      "gain": 0.15,
+      "ci": [
+        0.05063291139240506,
+        0.25
+      ],
+      "n": 80,
+      "score": 0.13999999999999999,
+      "action": "promote",
+      "reason": "成本調整後分數 +0.140，進入 Round 2"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "branch": "qwen/math_bn/glossary_anchor",
+  "model": "qwen",
+  "cell": "math_bn",
+  "strategy": "glossary_anchor",
+  "split": "r1",
+  "n": 80,
+  "baseline": 0.7,
+  "control": 0.6875,
+  "accuracy": 0.6875,
+  "vs_control": [
+    0.0,
+    -0.09876543209876543,
+    0.09210526315789473,
+    80
+  ],
+  "vs_baseline": [
+    -0.0125,
+    -0.1,
+    0.08139534883720931,
+    80
+  ],
+  "fix_rate": 0.3333333333333333,
+  "luck_rate": 0.3333333333333333,
+  "break_rate": 0.16071428571428573,
+  "lang_ok": 0.9875,
+  "mean_confidence": 1.0,
+  "avg_calls": 2.0,
+  "avg_latency_s": 223.78218797063454,
+  "avg_tokens": 1208.5,
+  "failure_types": {
+    "reasoning_error": 25
+  },
+  "failed_prediction_keys": [
+    "02516a46af57f59403ee",
+    "513002b70106116f6888",
+    "d25d0111096481efd2c7",
+    "79d5fe4e110420e79394",
+    "2bb0853629e13bfcde34",
+    "5a4b9aa0102d5b4ebc32",
+    "10422df3e5a88a2632c1",
+    "b485bcd370787eab0c99",
+    "6652cb44d0b4a39c577b",
+    "132d815f2f9f99182f37"
+  ]
+}

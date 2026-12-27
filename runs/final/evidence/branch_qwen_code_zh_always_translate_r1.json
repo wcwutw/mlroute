@@ -1,0 +1,42 @@
+{
+  "branch": "qwen/code_zh/always_translate",
+  "model": "qwen",
+  "cell": "code_zh",
+  "strategy": "always_translate",
+  "split": "r1",
+  "n": 40,
+  "baseline": 0.9,
+  "control": 0.95,
+  "accuracy": 0.875,
+  "vs_control": [
+    -0.075,
+    -0.175,
+    0.025,
+    40
+  ],
+  "vs_baseline": [
+    -0.025,
+    -0.125,
+    0.075,
+    40
+  ],
+  "fix_rate": 0.75,
+  "luck_rate": 0.75,
+  "break_rate": 0.1111111111111111,
+  "lang_ok": 0.925,
+  "mean_confidence": 1.0,
+  "avg_calls": 3.0,
+  "avg_latency_s": 186.1080129459966,
+  "avg_tokens": 973.35,
+  "failure_types": {
+    "language_drift": 3,
+    "code_error": 2
+  },
+  "failed_prediction_keys": [
+    "506412991a560576cc6d",
+    "6375277fbc85118f7482",
+    "51dea83a87eaefa41dc1",
+    "88c0a8f3bf31f609ec45",
+    "aafd6a119301845fbbcb"
+  ]
+}

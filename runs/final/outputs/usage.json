@@ -1,0 +1,22 @@
+{
+  "openai": {
+    "attempts": 3620,
+    "calls": 3620,
+    "tokens_in": 1021452,
+    "tokens_out": 291907
+  },
+  "qwen": {
+    "attempts": 4017,
+    "calls": 3756,
+    "tokens_in": 773974,
+    "tokens_out": 686786,
+    "retries": 261
+  },
+  "llama": {
+    "attempts": 4012,
+    "calls": 3363,
+    "tokens_in": 742505,
+    "tokens_out": 964813,
+    "retries": 647
+  }
+}

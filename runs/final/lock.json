@@ -1,0 +1,14 @@
+{
+  "hash": "6f5175c843ffe8c8f00e",
+  "tag": "False-['always_translate', 'glossary_anchor']",
+  "commit": "5c2c5d3",
+  "files": [
+    "mission.md",
+    "plan.json",
+    "seeds/seed_benchmark.json",
+    "models.json",
+    "prompts.json",
+    "data/math_parallel.json"
+  ],
+  "started": "2026-12-27T04:40:58+0800"
+}

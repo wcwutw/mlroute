@@ -1,0 +1,40 @@
+{
+  "branch": "llama/code_zh/always_translate",
+  "model": "llama",
+  "cell": "code_zh",
+  "strategy": "always_translate",
+  "split": "r1",
+  "n": 40,
+  "baseline": 0.9,
+  "control": 0.875,
+  "accuracy": 0.9,
+  "vs_control": [
+    0.025,
+    -0.075,
+    0.125,
+    40
+  ],
+  "vs_baseline": [
+    0.0,
+    -0.075,
+    0.075,
+    40
+  ],
+  "fix_rate": 0.5,
+  "luck_rate": 1.0,
+  "break_rate": 0.05555555555555555,
+  "lang_ok": 1.0,
+  "mean_confidence": 1.0,
+  "avg_calls": 3.0,
+  "avg_latency_s": 128.08525288929232,
+  "avg_tokens": 1122.525,
+  "failure_types": {
+    "code_error": 4
+  },
+  "failed_prediction_keys": [
+    "9e5f640e69b22067e2ec",
+    "c6420cca3260680af1c9",
+    "4c3fce3198db90db967a",
+    "e66229a8bdd856f4a190"
+  ]
+}

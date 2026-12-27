@@ -1,0 +1,38 @@
+{
+  "branch": "qwen/code_zh/glossary_anchor",
+  "model": "qwen",
+  "cell": "code_zh",
+  "strategy": "glossary_anchor",
+  "split": "r1",
+  "n": 40,
+  "baseline": 0.9,
+  "control": 0.95,
+  "accuracy": 0.95,
+  "vs_control": [
+    0.0,
+    -0.05,
+    0.05,
+    40
+  ],
+  "vs_baseline": [
+    0.05,
+    -0.025,
+    0.125,
+    40
+  ],
+  "fix_rate": 0.75,
+  "luck_rate": 0.75,
+  "break_rate": 0.027777777777777776,
+  "lang_ok": 1.0,
+  "mean_confidence": 1.0,
+  "avg_calls": 2.0,
+  "avg_latency_s": 217.71650271778927,
+  "avg_tokens": 1282.075,
+  "failure_types": {
+    "code_error": 2
+  },
+  "failed_prediction_keys": [
+    "84bd0f5a9bf45c03816f",
+    "58747301e905f7ec825f"
+  ]
+}

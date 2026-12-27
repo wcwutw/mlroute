@@ -1,0 +1,47 @@
+{
+  "branch": "llama/math_bn/always_translate",
+  "model": "llama",
+  "cell": "math_bn",
+  "strategy": "always_translate",
+  "split": "r1",
+  "n": 80,
+  "baseline": 0.6375,
+  "control": 0.6125,
+  "accuracy": 0.7625,
+  "vs_control": [
+    0.15,
+    0.0379746835443038,
+    0.2564102564102564,
+    80
+  ],
+  "vs_baseline": [
+    0.125,
+    0.0375,
+    0.21518987341772153,
+    80
+  ],
+  "fix_rate": 0.5172413793103449,
+  "luck_rate": 0.3448275862068966,
+  "break_rate": 0.09803921568627451,
+  "lang_ok": 0.0,
+  "mean_confidence": 0.9949999999999999,
+  "avg_calls": 2.0,
+  "avg_latency_s": 109.22895373203792,
+  "avg_tokens": 790.1625,
+  "failure_types": {
+    "reasoning_error": 17,
+    "truncated": 2
+  },
+  "failed_prediction_keys": [
+    "ffd1400480063eb4992c",
+    "d33fd8678028d51db9fb",
+    "9371e1104595628b11e8",
+    "fdf557f6a1349fd45563",
+    "4125c20bd8ed407ec186",
+    "ab3320af47354b508840",
+    "b8236bf17a8642a6de45",
+    "14f8bb4e2f77bbf60f56",
+    "bf1971bd4782152a3685",
+    "a735969a751bdb1342b6"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "branch": "qwen/culture_zh/always_translate",
+  "model": "qwen",
+  "cell": "culture_zh",
+  "strategy": "always_translate",
+  "split": "r1",
+  "n": 80,
+  "baseline": 0.625,
+  "control": 0.6625,
+  "accuracy": 0.65,
+  "vs_control": [
+    -0.0125,
+    -0.1125,
+    0.0875,
+    80
+  ],
+  "vs_baseline": [
+    0.025,
+    -0.075,
+    0.125,
+    80
+  ],
+  "fix_rate": 0.43333333333333335,
+  "luck_rate": 0.3333333333333333,
+  "break_rate": 0.22,
+  "lang_ok": 0.975,
+  "mean_confidence": 1.0,
+  "avg_calls": 3.0,
+  "avg_latency_s": 122.11758270992432,
+  "avg_tokens": 632.7875,
+  "failure_types": {
+    "cultural_meaning_loss": 26,
+    "language_drift": 2
+  },
+  "failed_prediction_keys": [
+    "f87a81591b73a730259f",
+    "761220af526c9ed0c5da",
+    "7be31457ef6773ee281b",
+    "bc7a683abcb668d0b526",
+    "5dbb0c11bc1d9c82faa2",
+    "4ba4d944dab27b44126f",
+    "a147e19f83c2323d70e2",
+    "4f31c8646dc355577fe9",
+    "220b41a87bc7f6f4ff04",
+    "61366f5b682ee3cd0fa0"
+  ]
+}

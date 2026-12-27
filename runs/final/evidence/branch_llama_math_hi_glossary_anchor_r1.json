@@ -1,0 +1,47 @@
+{
+  "branch": "llama/math_hi/glossary_anchor",
+  "model": "llama",
+  "cell": "math_hi",
+  "strategy": "glossary_anchor",
+  "split": "r1",
+  "n": 80,
+  "baseline": 0.6875,
+  "control": 0.7125,
+  "accuracy": 0.7,
+  "vs_control": [
+    -0.0125,
+    -0.0975609756097561,
+    0.07228915662650602,
+    80
+  ],
+  "vs_baseline": [
+    0.0125,
+    -0.07692307692307693,
+    0.10126582278481013,
+    80
+  ],
+  "fix_rate": 0.4,
+  "luck_rate": 0.44,
+  "break_rate": 0.16363636363636364,
+  "lang_ok": 1.0,
+  "mean_confidence": 0.9800000000000001,
+  "avg_calls": 2.0,
+  "avg_latency_s": 189.87166455807164,
+  "avg_tokens": 1097.8125,
+  "failure_types": {
+    "reasoning_error": 17,
+    "truncated": 7
+  },
+  "failed_prediction_keys": [
+    "059f041da7ea45298d75",
+    "b8096dcec84ff150a373",
+    "f6063a3d3095237a8e69",
+    "c997eb024363e7e6e6a7",
+    "f8844afebe78075dda4b",
+    "52dc3fb1828fe7c5a443",
+    "5ab828e035950b1367b9",
+    "fb461c0e28031e94d846",
+    "01b71726bd0dd485a8c9",
+    "3daec1a5f521c4015aea"
+  ]
+}

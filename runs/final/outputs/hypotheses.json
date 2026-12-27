@@ -1,0 +1,232 @@
+[
+  {
+    "id": "H1a",
+    "text": "孟加拉語數學（中資源），翻譯沒有明顯差別",
+    "cell": "math_bn",
+    "strategy": "always_translate",
+    "direction": "no_difference",
+    "margin": 0.15,
+    "model": "qwen",
+    "split": "r1",
+    "ci": [
+      0.0875,
+      -0.03614457831325301,
+      0.19753086419753085,
+      80
+    ],
+    "verdict": "證據不足"
+  },
+  {
+    "id": "H1a",
+    "text": "孟加拉語數學（中資源），翻譯沒有明顯差別",
+    "cell": "math_bn",
+    "strategy": "always_translate",
+    "direction": "no_difference",
+    "margin": 0.15,
+    "model": "llama",
+    "split": "r1",
+    "ci": [
+      0.125,
+      0.0375,
+      0.21518987341772153,
+      80
+    ],
+    "verdict": "證據不足"
+  },
+  {
+    "id": "H1b",
+    "text": "斯瓦希里語數學（低資源），翻譯優於母語",
+    "cell": "math_sw",
+    "strategy": "always_translate",
+    "direction": "greater",
+    "model": "qwen",
+    "split": "r1",
+    "ci": [
+      0.0125,
+      -0.0641025641025641,
+      0.08860759493670886,
+      80
+    ],
+    "verdict": "證據不足"
+  },
+  {
+    "id": "H1b",
+    "text": "斯瓦希里語數學（低資源），翻譯優於母語",
+    "cell": "math_sw",
+    "strategy": "always_translate",
+    "direction": "greater",
+    "model": "llama",
+    "split": "r2",
+    "ci": [
+      0.016666666666666666,
+      -0.08196721311475409,
+      0.11666666666666667,
+      60
+    ],
+    "verdict": "證據不足"
+  },
+  {
+    "id": "H1c",
+    "text": "印地語數學（高資源），翻譯沒有明顯差別",
+    "cell": "math_hi",
+    "strategy": "always_translate",
+    "direction": "no_difference",
+    "margin": 0.15,
+    "model": "qwen",
+    "split": "r1",
+    "ci": [
+      0.125,
+      0.04938271604938271,
+      0.20512820512820512,
+      80
+    ],
+    "verdict": "證據不足"
+  },
+  {
+    "id": "H1c",
+    "text": "印地語數學（高資源），翻譯沒有明顯差別",
+    "cell": "math_hi",
+    "strategy": "always_translate",
+    "direction": "no_difference",
+    "margin": 0.15,
+    "model": "llama",
+    "split": "r2",
+    "ci": [
+      0.05,
+      -0.01694915254237288,
+      0.12280701754385964,
+      60
+    ],
+    "verdict": "成立"
+  },
+  {
+    "id": "H1d",
+    "text": "約魯巴語數學（低資源），翻譯優於母語",
+    "cell": "math_yo",
+    "strategy": "always_translate",
+    "direction": "greater",
+    "model": "qwen",
+    "split": "r1",
+    "ci": [
+      0.025,
+      -0.05,
+      0.1,
+      40
+    ],
+    "verdict": "無法判定（接近全錯）"
+  },
+  {
+    "id": "H1d",
+    "text": "約魯巴語數學（低資源），翻譯優於母語",
+    "cell": "math_yo",
+    "strategy": "always_translate",
+    "direction": "greater",
+    "model": "llama",
+    "split": "r1",
+    "ci": [
+      -0.125,
+      -0.25,
+      -0.025,
+      40
+    ],
+    "verdict": "被推翻"
+  },
+  {
+    "id": "H1e",
+    "text": "中文程式題（中英夾雜），翻譯沒有明顯差別",
+    "cell": "code_zh",
+    "strategy": "always_translate",
+    "direction": "no_difference",
+    "margin": 0.15,
+    "model": "qwen",
+    "split": "r1",
+    "ci": [
+      -0.025,
+      -0.125,
+      0.075,
+      40
+    ],
+    "verdict": "成立"
+  },
+  {
+    "id": "H1e",
+    "text": "中文程式題（中英夾雜），翻譯沒有明顯差別",
+    "cell": "code_zh",
+    "strategy": "always_translate",
+    "direction": "no_difference",
+    "margin": 0.15,
+    "model": "llama",
+    "split": "r1",
+    "ci": [
+      0.0,
+      -0.075,
+      0.075,
+      40
+    ],
+    "verdict": "成立"
+  },
+  {
+    "id": "H2a",
+    "text": "台灣文化題，翻譯不如母語",
+    "cell": "culture_zh",
+    "strategy": "always_translate",
+    "direction": "less",
+    "model": "qwen",
+    "split": "r1",
+    "ci": [
+      0.025,
+      -0.075,
+      0.125,
+      80
+    ],
+    "verdict": "證據不足"
+  },
+  {
+    "id": "H2a",
+    "text": "台灣文化題，翻譯不如母語",
+    "cell": "culture_zh",
+    "strategy": "always_translate",
+    "direction": "less",
+    "model": "llama",
+    "split": "r1",
+    "ci": [
+      -0.15,
+      -0.25,
+      -0.05,
+      80
+    ],
+    "verdict": "成立"
+  },
+  {
+    "id": "H2b",
+    "text": "台灣文化題，詞彙錨定優於母語",
+    "cell": "culture_zh",
+    "strategy": "glossary_anchor",
+    "direction": "greater",
+    "model": "qwen",
+    "split": "r1",
+    "ci": [
+      -0.0875,
+      -0.175,
+      0.0,
+      80
+    ],
+    "verdict": "證據不足"
+  },
+  {
+    "id": "H2b",
+    "text": "台灣文化題，詞彙錨定優於母語",
+    "cell": "culture_zh",
+    "strategy": "glossary_anchor",
+    "direction": "greater",
+    "model": "llama",
+    "split": "r1",
+    "ci": [
+      0.0125,
+      -0.075,
+      0.1,
+      80
+    ],
+    "verdict": "證據不足"
+  }
+]

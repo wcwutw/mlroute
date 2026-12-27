@@ -1,0 +1,9 @@
+{
+  "openai": {
+    "n": 26,
+    "good_accept": 1.0,
+    "bad_reject": 1.0,
+    "balanced_accuracy": 1.0,
+    "used": true
+  }
+}

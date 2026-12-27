@@ -1,0 +1,46 @@
+{
+  "branch": "qwen/math_yo/always_translate",
+  "model": "qwen",
+  "cell": "math_yo",
+  "strategy": "always_translate",
+  "split": "r1",
+  "n": 40,
+  "baseline": 0.05,
+  "control": 0.05,
+  "accuracy": 0.075,
+  "vs_control": [
+    0.025,
+    -0.05,
+    0.1,
+    40
+  ],
+  "vs_baseline": [
+    0.025,
+    -0.05,
+    0.1,
+    40
+  ],
+  "fix_rate": 0.05263157894736842,
+  "luck_rate": 0.05263157894736842,
+  "break_rate": 0.5,
+  "lang_ok": 0.0,
+  "mean_confidence": 1.0,
+  "avg_calls": 2.0,
+  "avg_latency_s": 165.54349980857222,
+  "avg_tokens": 627.525,
+  "failure_types": {
+    "reasoning_error": 37
+  },
+  "failed_prediction_keys": [
+    "4a4f6c5c5a495565c5ea",
+    "a2e0dd50c9b39d3e15f9",
+    "0f6a21b42fca06558214",
+    "0eb7d1816c18683b61c7",
+    "9e347fbb9e28a5f337b2",
+    "7d6a6d14791fafd8bb05",
+    "40a7c5b610170b4c8fed",
+    "a91fab5d7950b60a4d6f",
+    "86263870631fbba88132",
+    "71702d3111e3b33878bf"
+  ]
+}

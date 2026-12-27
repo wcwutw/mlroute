@@ -1,0 +1,47 @@
+{
+  "branch": "llama/culture_zh/always_translate",
+  "model": "llama",
+  "cell": "culture_zh",
+  "strategy": "always_translate",
+  "split": "r1",
+  "n": 80,
+  "baseline": 0.525,
+  "control": 0.475,
+  "accuracy": 0.375,
+  "vs_control": [
+    -0.1,
+    -0.2,
+    0.0,
+    80
+  ],
+  "vs_baseline": [
+    -0.15,
+    -0.25,
+    -0.05,
+    80
+  ],
+  "fix_rate": 0.21052631578947367,
+  "luck_rate": 0.18421052631578946,
+  "break_rate": 0.47619047619047616,
+  "lang_ok": 0.975,
+  "mean_confidence": 1.0,
+  "avg_calls": 3.0,
+  "avg_latency_s": 97.32724688772578,
+  "avg_tokens": 815.2125,
+  "failure_types": {
+    "cultural_meaning_loss": 49,
+    "language_drift": 1
+  },
+  "failed_prediction_keys": [
+    "5a1577d19ee5ef5563f9",
+    "aa71bba37ecae363c8d5",
+    "48c81727a723c4f3ec44",
+    "192882df0af67528b35c",
+    "4532c1d869579aa36671",
+    "df71a6cfcc2f9c7c1756",
+    "7e64fba3ab97ad45ed42",
+    "5d0ecc17d186f3c312bc",
+    "6bbe4bde504aafef7b9f",
+    "6ed2c22e634db21dcb35"
+  ]
+}

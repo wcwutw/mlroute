@@ -1,0 +1,46 @@
+{
+  "branch": "llama/culture_zh/glossary_anchor",
+  "model": "llama",
+  "cell": "culture_zh",
+  "strategy": "glossary_anchor",
+  "split": "r1",
+  "n": 80,
+  "baseline": 0.525,
+  "control": 0.475,
+  "accuracy": 0.5375,
+  "vs_control": [
+    0.0625,
+    -0.0125,
+    0.1375,
+    80
+  ],
+  "vs_baseline": [
+    0.0125,
+    -0.075,
+    0.1,
+    80
+  ],
+  "fix_rate": 0.2631578947368421,
+  "luck_rate": 0.18421052631578946,
+  "break_rate": 0.21428571428571427,
+  "lang_ok": 1.0,
+  "mean_confidence": 1.0,
+  "avg_calls": 2.0,
+  "avg_latency_s": 45.50138857970014,
+  "avg_tokens": 475.15,
+  "failure_types": {
+    "cultural_meaning_loss": 37
+  },
+  "failed_prediction_keys": [
+    "51bc5c3aac97872ce51c",
+    "351bd6fb59ca0be6790b",
+    "c6c96e68096038550c65",
+    "d37ec1c39ca0b3beded2",
+    "eae76a21920d243b5add",
+    "20c8206a4e9fc2d7f98f",
+    "b365b2a76a1109475013",
+    "c7661a49b8026c9e83aa",
+    "f02d1f3ed343ab42c288",
+    "3b96df7bfea408c9db25"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "branch": "llama/code_zh/glossary_anchor",
+  "model": "llama",
+  "cell": "code_zh",
+  "strategy": "glossary_anchor",
+  "split": "r1",
+  "n": 40,
+  "baseline": 0.9,
+  "control": 0.875,
+  "accuracy": 0.825,
+  "vs_control": [
+    -0.05,
+    -0.175,
+    0.05,
+    40
+  ],
+  "vs_baseline": [
+    -0.075,
+    -0.15,
+    -0.025,
+    40
+  ],
+  "fix_rate": 0.0,
+  "luck_rate": 1.0,
+  "break_rate": 0.08333333333333333,
+  "lang_ok": 1.0,
+  "mean_confidence": 1.0,
+  "avg_calls": 2.0,
+  "avg_latency_s": 181.77850595721975,
+  "avg_tokens": 1657.525,
+  "failure_types": {
+    "code_error": 7
+  },
+  "failed_prediction_keys": [
+    "69bd6f226858b4b4b24c",
+    "04b598490065f0436a99",
+    "c58b30085704b8d4b6fc",
+    "d912e26a7b123875a57a",
+    "c779e872b9479c3b93f1",
+    "b1d573ac315766eacbcc",
+    "3a086246c56f50ac8e28"
+  ]
+}

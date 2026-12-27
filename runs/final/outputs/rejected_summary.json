@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "non_en_multistep_reasoning: formulas_disagree": 9,
+    "non_en_multistep_reasoning: critic_rejected": 81,
+    "non_en_multistep_reasoning: formula_invalid": 19,
+    "non_en_multistep_reasoning: no_valid_variation": 4,
+    "cultural_idiom_loss: critic_rejected": 107,
+    "cultural_idiom_loss: bad_answer_accepted": 27,
+    "cultural_idiom_loss: literal_meaning": 61,
+    "cultural_idiom_loss: simplified_chinese": 7,
+    "cultural_idiom_loss: good_answer_rejected": 23,
+    "cultural_idiom_loss: blind_answer_disagrees": 59,
+    "cultural_idiom_loss: too_many_concepts": 1,
+    "cultural_idiom_loss: critic_unparseable": 2,
+    "cultural_idiom_loss: phrase_already_used": 1,
+    "code_switching_drift: reference_fails_tests": 33,
+    "code_switching_drift: tests_out_of_spec": 20,
+    "code_switching_drift: critic_rejected": 1,
+    "near_duplicate": 0
+  },
+  "notes": []
+}
